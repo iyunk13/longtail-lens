@@ -176,8 +176,12 @@ async function loadData() {
   } catch { /* fallback below */ }
   if (!data.newPools.length && snap?.new_pools?.length) data.newPools = dedupe(snap.new_pools);
 
-  // OHLCV sparklines for top 15 by 24h volume (live, batches of 5 to stay polite)
-  const top = [...data.trending].sort((a, b) => (b.volume.h24 || 0) - (a.volume.h24 || 0)).slice(0, 15);
+  // OHLCV sparklines for the leaderboard: union of top 15 by 24h volume and
+  // top 15 by Survival Score (the leaderboard is score-sorted, so volume-only
+  // coverage would leave most rows without a chart). Batches of 5 to stay polite.
+  const byVol = [...data.trending].sort((a, b) => (b.volume.h24 || 0) - (a.volume.h24 || 0)).slice(0, 15);
+  const byScore = [...data.trending].sort((a, b) => survivalScore(b).total - survivalScore(a).total).slice(0, 15);
+  const top = [...new Map([...byVol, ...byScore].map((p) => [p.address, p])).values()].filter((p) => p.address);
   for (let i = 0; i < top.length; i += 5) {
     await Promise.all(top.slice(i, i + 5).map(async (p) => {
       if (!p.address) return;

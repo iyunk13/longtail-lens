@@ -96,11 +96,25 @@ async function main() {
     await sleep(1200);
   }
 
-  // 3) OHLCV (daily, 14 candles) for the top 15 trending pools by 24h volume
-  const top = [...snap.trending]
-    .filter((p) => p.address)
-    .sort((a, b) => (b.volume.h24 || 0) - (a.volume.h24 || 0))
-    .slice(0, 15);
+  // 3) OHLCV (daily, 14 candles) for the leaderboard: union of top 15 by 24h
+  // volume and top 15 by Survival Score (leaderboard is score-sorted).
+  // Score formula duplicated from app.js survivalScore — keep in sync.
+  const scoreOf = (p) => {
+    const age = p.created_at ? (Date.now() - new Date(p.created_at).getTime()) / 86400000 : null;
+    const agePts = age == null ? 0 : Math.min(age / 30, 1) * 25;
+    const ratio = p.reserve_usd != null && p.fdv_usd ? p.reserve_usd / p.fdv_usd : 0;
+    const liqPts = Math.min(ratio / 0.1, 1) * 25;
+    const volPts = Math.min(Math.log10((p.volume?.h24 || 0) + 1) / 6, 1) * 25;
+    const buys = p.tx?.buys_h24 ?? 0, sells = p.tx?.sells_h24 ?? 0;
+    const buyRatio = buys + sells > 0 ? buys / (buys + sells) : 0.5;
+    const buyPts = Math.max(0, Math.min((buyRatio - 0.3) / 0.4, 1)) * 25;
+    let total = agePts + liqPts + volPts + buyPts;
+    if (p.reserve_usd != null && p.reserve_usd < 50) total = Math.min(total, 10);
+    return Math.round(Math.min(total, 100));
+  };
+  const byVol = [...snap.trending].filter((p) => p.address).sort((a, b) => (b.volume.h24 || 0) - (a.volume.h24 || 0)).slice(0, 15);
+  const byScore = [...snap.trending].filter((p) => p.address).sort((a, b) => scoreOf(b) - scoreOf(a)).slice(0, 15);
+  const top = [...new Map([...byVol, ...byScore].map((p) => [p.address, p])).values()];
   for (const p of top) {
     console.log(`GT ohlcv ${p.symbol}...`);
     const d = await getJson(`${GT}/networks/solana/pools/${p.address}/ohlcv/day?aggregate=1&limit=14`);
