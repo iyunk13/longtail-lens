@@ -1,0 +1,4740 @@
+{
+  "fetched_at": "2026-12-11T05:05:47.416Z",
+  "trending": [
+    {
+      "address": "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo",
+      "name": "TWO / SOL",
+      "symbol": "TWO",
+      "price_usd": 0.0014067315462121634,
+      "fdv_usd": 1348988.55715969,
+      "market_cap_usd": 1348988.82470275,
+      "reserve_usd": 94246.3612,
+      "created_at": "2026-12-09T12:10:13Z",
+      "change": {
+        "m5": 4.41,
+        "h1": 6.301,
+        "h6": 4.188,
+        "h24": 50.177
+      },
+      "volume": {
+        "h1": 34625.4520009545,
+        "h6": 410873.11674828,
+        "h24": 3197196.72982009
+      },
+      "tx": {
+        "buys_h24": 25595,
+        "sells_h24": 21145,
+        "buyers_h24": 6848,
+        "sellers_h24": 6187
+      }
+    },
+    {
+      "address": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
+      "name": "QEPE / WBTC",
+      "symbol": "QEPE",
+      "price_usd": 0.00017662430033350238,
+      "fdv_usd": 170630.748834528,
+      "market_cap_usd": null,
+      "reserve_usd": 42329.1758,
+      "created_at": "2026-12-09T23:20:45Z",
+      "change": {
+        "m5": -2.551,
+        "h1": -5.492,
+        "h6": -52.124,
+        "h24": -72.318
+      },
+      "volume": {
+        "h1": 27360.4438085662,
+        "h6": 334658.115301536,
+        "h24": 2351872.50181259
+      },
+      "tx": {
+        "buys_h24": 25042,
+        "sells_h24": 17838,
+        "buyers_h24": 6032,
+        "sellers_h24": 6126
+      }
+    },
+    {
+      "address": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
+      "name": "bob / SOL",
+      "symbol": "bob",
+      "price_usd": 0.0001327842649311524,
+      "fdv_usd": 129844.880169371,
+      "market_cap_usd": null,
+      "reserve_usd": 26047.6679,
+      "created_at": "2026-12-10T16:28:18Z",
+      "change": {
+        "m5": -3.319,
+        "h1": 19.581,
+        "h6": 4.062,
+        "h24": 485.128
+      },
+      "volume": {
+        "h1": 50490.7142492533,
+        "h6": 203654.976924805,
+        "h24": 2364627.55447443
+      },
+      "tx": {
+        "buys_h24": 31699,
+        "sells_h24": 26583,
+        "buyers_h24": 7547,
+        "sellers_h24": 6719
+      }
+    },
+    {
+      "address": "DNbigxWkHfPoV3e2VXgdAFD1vNHu1tkhNB7qBxYAUFgc",
+      "name": "FUNNY / SOL",
+      "symbol": "FUNNY",
+      "price_usd": 0.00045403844369361557,
+      "fdv_usd": 443575.199524981,
+      "market_cap_usd": 443575.202888342,
+      "reserve_usd": 43497.2821,
+      "created_at": "2026-12-01T14:40:19Z",
+      "change": {
+        "m5": -0.259,
+        "h1": -6.719,
+        "h6": -21.761,
+        "h24": 18.76
+      },
+      "volume": {
+        "h1": 2031.2323371961,
+        "h6": 17989.6598989946,
+        "h24": 79985.6297327428
+      },
+      "tx": {
+        "buys_h24": 35280,
+        "sells_h24": 34629,
+        "buyers_h24": 35118,
+        "sellers_h24": 33973
+      }
+    },
+    {
+      "address": "BHKyty1uDDxSwAkhkefn8ZwNQZjfQrmC672D2UW874dD",
+      "name": "PINO / SOL",
+      "symbol": "PINO",
+      "price_usd": 0.0015828811327534638,
+      "fdv_usd": 1462596.72628512,
+      "market_cap_usd": null,
+      "reserve_usd": 93401.3756,
+      "created_at": "2026-09-29T20:03:28Z",
+      "change": {
+        "m5": -0.028,
+        "h1": 9.763,
+        "h6": 11.924,
+        "h24": -3.205
+      },
+      "volume": {
+        "h1": 26396.5321426152,
+        "h6": 127630.981612925,
+        "h24": 363411.274122774
+      },
+      "tx": {
+        "buys_h24": 3284,
+        "sells_h24": 6218,
+        "buyers_h24": 1208,
+        "sellers_h24": 1173
+      }
+    },
+    {
+      "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "name": "CLAUDIA / SOL",
+      "symbol": "CLAUDIA",
+      "price_usd": 0.011041019921594848,
+      "fdv_usd": 10447133.4895986,
+      "market_cap_usd": 10447133.5472257,
+      "reserve_usd": 482603.0309,
+      "created_at": "2026-10-07T01:44:30Z",
+      "change": {
+        "m5": -0.902,
+        "h1": -5.825,
+        "h6": -11.836,
+        "h24": -16.023
+      },
+      "volume": {
+        "h1": 71632.6703124048,
+        "h6": 190858.061568018,
+        "h24": 797642.238813041
+      },
+      "tx": {
+        "buys_h24": 3678,
+        "sells_h24": 3494,
+        "buyers_h24": 1122,
+        "sellers_h24": 1303
+      }
+    },
+    {
+      "address": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
+      "name": "ETCHY / SOL",
+      "symbol": "ETCHY",
+      "price_usd": 0.006051212396918726,
+      "fdv_usd": 5321756.05182677,
+      "market_cap_usd": 5326002.20200783,
+      "reserve_usd": 217957.9093,
+      "created_at": "2026-11-20T20:35:34Z",
+      "change": {
+        "m5": 3.077,
+        "h1": -1.293,
+        "h6": 25.584,
+        "h24": 72.296
+      },
+      "volume": {
+        "h1": 40314.6324805085,
+        "h6": 279301.239964322,
+        "h24": 975237.944209286
+      },
+      "tx": {
+        "buys_h24": 4413,
+        "sells_h24": 3717,
+        "buyers_h24": 1595,
+        "sellers_h24": 1564
+      }
+    },
+    {
+      "address": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "name": "Punch / SOL",
+      "symbol": "Punch",
+      "price_usd": 0.0004988852835780915,
+      "fdv_usd": 498737.469590504,
+      "market_cap_usd": 498737.469630485,
+      "reserve_usd": 143792.3396,
+      "created_at": "2026-02-05T09:01:05Z",
+      "change": {
+        "m5": -1.104,
+        "h1": -1.073,
+        "h6": 1.836,
+        "h24": 40.074
+      },
+      "volume": {
+        "h1": 3349.7880675774,
+        "h6": 48397.680547461,
+        "h24": 322999.635302697
+      },
+      "tx": {
+        "buys_h24": 2345,
+        "sells_h24": 2323,
+        "buyers_h24": 991,
+        "sellers_h24": 980
+      }
+    },
+    {
+      "address": "GR2Fb1RPzX6xqwFEx1TF3hNAuckDhxvG21Vqf2yNz5JL",
+      "name": "Poppy / SOL",
+      "symbol": "Poppy",
+      "price_usd": 0.00039081197960277555,
+      "fdv_usd": 376029.702944683,
+      "market_cap_usd": 376030.032084949,
+      "reserve_usd": 50023.4715,
+      "created_at": "2026-12-07T15:25:48Z",
+      "change": {
+        "m5": 3.939,
+        "h1": -2.322,
+        "h6": 155.439,
+        "h24": 150.76
+      },
+      "volume": {
+        "h1": 19474.0666425376,
+        "h6": 775389.96042619,
+        "h24": 932131.518858225
+      },
+      "tx": {
+        "buys_h24": 11341,
+        "sells_h24": 8117,
+        "buyers_h24": 2561,
+        "sellers_h24": 2435
+      }
+    },
+    {
+      "address": "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg",
+      "name": "STONK / SOL",
+      "symbol": "STONK",
+      "price_usd": 0.05653675711163198,
+      "fdv_usd": 42851032.6996279,
+      "market_cap_usd": 42852883.2975588,
+      "reserve_usd": 976362.072,
+      "created_at": "2026-08-05T03:58:13Z",
+      "change": {
+        "m5": 0,
+        "h1": 0.94,
+        "h6": -2.909,
+        "h24": -12.093
+      },
+      "volume": {
+        "h1": 5890.5230461884,
+        "h6": 230498.934848208,
+        "h24": 1071325.45103389
+      },
+      "tx": {
+        "buys_h24": 5410,
+        "sells_h24": 4925,
+        "buyers_h24": 2169,
+        "sellers_h24": 2133
+      }
+    },
+    {
+      "address": "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w",
+      "name": "CASH / USDC",
+      "symbol": "CASH",
+      "price_usd": 1.0011634453518363,
+      "fdv_usd": 137656887.324478,
+      "market_cap_usd": 137656887.324478,
+      "reserve_usd": 2674099.4694,
+      "created_at": "2026-05-01T00:07:21Z",
+      "change": {
+        "m5": -0.051,
+        "h1": 0.063,
+        "h6": 0.18,
+        "h24": 0.207
+      },
+      "volume": {
+        "h1": 337566.20701939,
+        "h6": 630532.359993065,
+        "h24": 3904306.2412595
+      },
+      "tx": {
+        "buys_h24": 15162,
+        "sells_h24": 20304,
+        "buyers_h24": 8033,
+        "sellers_h24": 9163
+      }
+    },
+    {
+      "address": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
+      "name": "LDR / SOL",
+      "symbol": "LDR",
+      "price_usd": 0.00011080144957666488,
+      "fdv_usd": 105285.875698229,
+      "market_cap_usd": 105285.875698229,
+      "reserve_usd": 22410.4297,
+      "created_at": "2026-12-09T05:45:26Z",
+      "change": {
+        "m5": 0.627,
+        "h1": -0.687,
+        "h6": -16.065,
+        "h24": 3.836
+      },
+      "volume": {
+        "h1": 1547.6368670936,
+        "h6": 26922.0749433955,
+        "h24": 214312.976661614
+      },
+      "tx": {
+        "buys_h24": 2668,
+        "sells_h24": 2310,
+        "buyers_h24": 944,
+        "sellers_h24": 945
+      }
+    },
+    {
+      "address": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "name": "TripleT / SOL",
+      "symbol": "TripleT",
+      "price_usd": 0.0021740636095901092,
+      "fdv_usd": 2173768.57758608,
+      "market_cap_usd": 2173768.57764518,
+      "reserve_usd": 262193.3122,
+      "created_at": "2026-02-24T08:43:46Z",
+      "change": {
+        "m5": -1.102,
+        "h1": 2.741,
+        "h6": 9.736,
+        "h24": -12.75
+      },
+      "volume": {
+        "h1": 5125.74674809,
+        "h6": 41469.3821043255,
+        "h24": 257923.891746407
+      },
+      "tx": {
+        "buys_h24": 1850,
+        "sells_h24": 1585,
+        "buyers_h24": 739,
+        "sellers_h24": 836
+      }
+    },
+    {
+      "address": "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF",
+      "name": "WETH / SOL",
+      "symbol": "WETH",
+      "price_usd": 1453.1457267522885,
+      "fdv_usd": 72023752.5839719,
+      "market_cap_usd": 0,
+      "reserve_usd": 3518810.1504,
+      "created_at": "2026-05-01T00:00:04Z",
+      "change": {
+        "m5": 0.054,
+        "h1": 0.225,
+        "h6": 0.615,
+        "h24": -1.564
+      },
+      "volume": {
+        "h1": 125429.518033092,
+        "h6": 935016.759254436,
+        "h24": 5908415.51390008
+      },
+      "tx": {
+        "buys_h24": 8828,
+        "sells_h24": 8077,
+        "buyers_h24": 1815,
+        "sellers_h24": 2073
+      }
+    },
+    {
+      "address": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
+      "name": "MOONCAT / WBTC",
+      "symbol": "MOONCAT",
+      "price_usd": 0.0005713004307226502,
+      "fdv_usd": 567241.473940648,
+      "market_cap_usd": null,
+      "reserve_usd": 73086.599,
+      "created_at": "2026-12-11T01:02:09Z",
+      "change": {
+        "m5": 2.661,
+        "h1": -24.827,
+        "h6": 1227.398,
+        "h24": 1227.398
+      },
+      "volume": {
+        "h1": 217283.580290609,
+        "h6": 3781675.97213563,
+        "h24": 3781675.97213563
+      },
+      "tx": {
+        "buys_h24": 39323,
+        "sells_h24": 30958,
+        "buyers_h24": 8795,
+        "sellers_h24": 7045
+      }
+    },
+    {
+      "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "name": "SI / NVDAx",
+      "symbol": "SI",
+      "price_usd": 0.013056981183938833,
+      "fdv_usd": 12975228.33833,
+      "market_cap_usd": 12975248.3720556,
+      "reserve_usd": 422564.956,
+      "created_at": "2026-09-21T15:45:01Z",
+      "change": {
+        "m5": 0,
+        "h1": -4.478,
+        "h6": -7.283,
+        "h24": -21.552
+      },
+      "volume": {
+        "h1": 1016.36469342,
+        "h6": 42621.9854981468,
+        "h24": 157857.769475258
+      },
+      "tx": {
+        "buys_h24": 273,
+        "sells_h24": 330,
+        "buyers_h24": 154,
+        "sellers_h24": 141
+      }
+    },
+    {
+      "address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "name": "USELESS / SOL",
+      "symbol": "USELESS",
+      "price_usd": 0.07760058328024763,
+      "fdv_usd": 77528936.6843467,
+      "market_cap_usd": 77595955.3379664,
+      "reserve_usd": 2202629.4057,
+      "created_at": "2026-05-01T00:03:14Z",
+      "change": {
+        "m5": 0.051,
+        "h1": 0.462,
+        "h6": 0.842,
+        "h24": -5.497
+      },
+      "volume": {
+        "h1": 15737.4542298124,
+        "h6": 84109.7929699128,
+        "h24": 338940.170753161
+      },
+      "tx": {
+        "buys_h24": 1081,
+        "sells_h24": 1166,
+        "buyers_h24": 88,
+        "sellers_h24": 154
+      }
+    },
+    {
+      "address": "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc",
+      "name": "SHRINCS / WBTC",
+      "symbol": "SHRINCS",
+      "price_usd": 0.00007191372760745026,
+      "fdv_usd": 69471.2107531921,
+      "market_cap_usd": null,
+      "reserve_usd": 24124.4808,
+      "created_at": "2026-12-10T01:02:41Z",
+      "change": {
+        "m5": 0.475,
+        "h1": 21.009,
+        "h6": 62.859,
+        "h24": -54.824
+      },
+      "volume": {
+        "h1": 10243.7980264523,
+        "h6": 94043.8237168009,
+        "h24": 1225662.44496696
+      },
+      "tx": {
+        "buys_h24": 11678,
+        "sells_h24": 8987,
+        "buyers_h24": 3551,
+        "sellers_h24": 3370
+      }
+    },
+    {
+      "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "name": "mihao / SOL",
+      "symbol": "mihao",
+      "price_usd": 0.0026023107177512318,
+      "fdv_usd": 2448237.62682808,
+      "market_cap_usd": 2448237.93537414,
+      "reserve_usd": 192954.613,
+      "created_at": "2026-10-25T16:43:15Z",
+      "change": {
+        "m5": -0.327,
+        "h1": -0.162,
+        "h6": 6.061,
+        "h24": 5.471
+      },
+      "volume": {
+        "h1": 9320.9850704668,
+        "h6": 40292.4511750945,
+        "h24": 190631.079200581
+      },
+      "tx": {
+        "buys_h24": 1758,
+        "sells_h24": 897,
+        "buyers_h24": 556,
+        "sellers_h24": 489
+      }
+    },
+    {
+      "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+      "name": "$WIF / SOL",
+      "symbol": "$WIF",
+      "price_usd": 0.11631657815037083,
+      "fdv_usd": 116181212.045703,
+      "market_cap_usd": 116191699.791112,
+      "reserve_usd": 3289368.6119,
+      "created_at": "2023-11-20T20:10:04Z",
+      "change": {
+        "m5": 0,
+        "h1": 0.395,
+        "h6": 0.895,
+        "h24": -1.448
+      },
+      "volume": {
+        "h1": 3700.1763186889,
+        "h6": 42748.5328432565,
+        "h24": 327636.647049444
+      },
+      "tx": {
+        "buys_h24": 1267,
+        "sells_h24": 1128,
+        "buyers_h24": 43,
+        "sellers_h24": 61
+      }
+    },
+    {
+      "address": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
+      "name": "Fartcoin / SOL",
+      "symbol": "Fartcoin",
+      "price_usd": 0.05626068782164744,
+      "fdv_usd": 56255818.1792813,
+      "market_cap_usd": 56255818.1872962,
+      "reserve_usd": 3530664.6408,
+      "created_at": "2024-10-18T06:09:47Z",
+      "change": {
+        "m5": -0.01,
+        "h1": -0.545,
+        "h6": -0.886,
+        "h24": -4.203
+      },
+      "volume": {
+        "h1": 5433.5581143475,
+        "h6": 35129.2070668658,
+        "h24": 297492.300456703
+      },
+      "tx": {
+        "buys_h24": 622,
+        "sells_h24": 672,
+        "buyers_h24": 78,
+        "sellers_h24": 129
+      }
+    },
+    {
+      "address": "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C",
+      "name": "ZEC / SOL",
+      "symbol": "ZEC",
+      "price_usd": 744.0304968749306,
+      "fdv_usd": 78297413.5938898,
+      "market_cap_usd": 78275241.9484354,
+      "reserve_usd": 2830254.8559,
+      "created_at": "2026-05-09T02:35:31Z",
+      "change": {
+        "m5": -0.075,
+        "h1": 0.104,
+        "h6": -0.628,
+        "h24": -6.098
+      },
+      "volume": {
+        "h1": 180046.452803707,
+        "h6": 1253866.9181926,
+        "h24": 7311515.08482118
+      },
+      "tx": {
+        "buys_h24": 6768,
+        "sells_h24": 7384,
+        "buyers_h24": 608,
+        "sellers_h24": 591
+      }
+    },
+    {
+      "address": "8WwcNqdZjCY5Pt7AkhupAFknV2txca9sq6YBkGzLbvdt",
+      "name": "pippin / SOL",
+      "symbol": "pippin",
+      "price_usd": 0.009724199259785848,
+      "fdv_usd": 9766178.72244911,
+      "market_cap_usd": 9766178.7283331,
+      "reserve_usd": 2239636.6826,
+      "created_at": "2026-05-01T00:00:05Z",
+      "change": {
+        "m5": 0.665,
+        "h1": 1.549,
+        "h6": 2.531,
+        "h24": -2.145
+      },
+      "volume": {
+        "h1": 12086.8763527581,
+        "h6": 38633.7921359475,
+        "h24": 420369.039297796
+      },
+      "tx": {
+        "buys_h24": 3316,
+        "sells_h24": 3608,
+        "buyers_h24": 1150,
+        "sellers_h24": 1053
+      }
+    },
+    {
+      "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "name": "CATE / SOL",
+      "symbol": "CATE",
+      "price_usd": 0.019043990977444365,
+      "fdv_usd": 18361050.5916541,
+      "market_cap_usd": 18365576.8836998,
+      "reserve_usd": 1234953.6171,
+      "created_at": "2026-07-26T16:32:43Z",
+      "change": {
+        "m5": -0.408,
+        "h1": 3.819,
+        "h6": 1.035,
+        "h24": -5.852
+      },
+      "volume": {
+        "h1": 23463.9683829897,
+        "h6": 93326.9441415234,
+        "h24": 414574.323947986
+      },
+      "tx": {
+        "buys_h24": 1438,
+        "sells_h24": 1219,
+        "buyers_h24": 491,
+        "sellers_h24": 577
+      }
+    },
+    {
+      "address": "DjZhjWRwEbfqDjCfUAY4Fsiq9Bfu1LfjnoYP6G4vcNkc",
+      "name": "SC / SPCXx",
+      "symbol": "SC",
+      "price_usd": 0.000253232108563896,
+      "fdv_usd": 245021.9506,
+      "market_cap_usd": null,
+      "reserve_usd": 36704.67,
+      "created_at": "2026-12-10T07:45:33Z",
+      "change": {
+        "m5": 15.074,
+        "h1": 16.198,
+        "h6": -36.457,
+        "h24": 904.894
+      },
+      "volume": {
+        "h1": 16207.7279657097,
+        "h6": 127916.038083623,
+        "h24": 1402990.54720663
+      },
+      "tx": {
+        "buys_h24": 19759,
+        "sells_h24": 13491,
+        "buyers_h24": 5277,
+        "sellers_h24": 4403
+      }
+    },
+    {
+      "address": "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza",
+      "name": "SPCX / USDC",
+      "symbol": "SPCX",
+      "price_usd": 136.46489029365128,
+      "fdv_usd": 14803679.4387391,
+      "market_cap_usd": 14766904.2662837,
+      "reserve_usd": 2576015.9426,
+      "created_at": "2026-06-12T15:57:12Z",
+      "change": {
+        "m5": -0.235,
+        "h1": -0.395,
+        "h6": -0.914,
+        "h24": -0.874
+      },
+      "volume": {
+        "h1": 36459.1490216849,
+        "h6": 719789.66849372,
+        "h24": 3834084.75272692
+      },
+      "tx": {
+        "buys_h24": 10512,
+        "sells_h24": 12517,
+        "buyers_h24": 3378,
+        "sellers_h24": 3683
+      }
+    },
+    {
+      "address": "GtdLqCa8hM3brCRbuJRGU1yM7Hyt7dvjv6n3oUayqZf1",
+      "name": "QNTS / SOL",
+      "symbol": "QNTS",
+      "price_usd": 0.00026664473342499355,
+      "fdv_usd": 266359.387876456,
+      "market_cap_usd": null,
+      "reserve_usd": 33817.2438,
+      "created_at": "2026-12-09T21:04:14Z",
+      "change": {
+        "m5": 0,
+        "h1": 39.618,
+        "h6": -0.642,
+        "h24": -56.747
+      },
+      "volume": {
+        "h1": 4652.7362331931,
+        "h6": 19065.0599493983,
+        "h24": 200743.142797103
+      },
+      "tx": {
+        "buys_h24": 2657,
+        "sells_h24": 1467,
+        "buyers_h24": 924,
+        "sellers_h24": 719
+      }
+    },
+    {
+      "address": "HCtsvU46BnoksJX4Cawz6TfXocomUhEcBmnrxJqjfFoV",
+      "name": "NEURABOOK / SOL",
+      "symbol": "NEURABOOK",
+      "price_usd": 0.000054800237794323814,
+      "fdv_usd": 53912.8818571418,
+      "market_cap_usd": null,
+      "reserve_usd": 16089.9724,
+      "created_at": "2026-12-10T08:26:03Z",
+      "change": {
+        "m5": 1.047,
+        "h1": -8.464,
+        "h6": 78.744,
+        "h24": 133.1
+      },
+      "volume": {
+        "h1": 10400.7090983355,
+        "h6": 95582.8699427088,
+        "h24": 1303358.53616781
+      },
+      "tx": {
+        "buys_h24": 16936,
+        "sells_h24": 14244,
+        "buyers_h24": 3802,
+        "sellers_h24": 3557
+      }
+    },
+    {
+      "address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+      "name": "JIMMY / SOL",
+      "symbol": "JIMMY",
+      "price_usd": 0.00011143102534479,
+      "fdv_usd": 104051.821845521,
+      "market_cap_usd": 104051.821845521,
+      "reserve_usd": 30520.6411,
+      "created_at": "2026-11-23T21:11:11Z",
+      "change": {
+        "m5": -0.34,
+        "h1": -1.826,
+        "h6": -8.412,
+        "h24": -5.586
+      },
+      "volume": {
+        "h1": 2308.178130287,
+        "h6": 16844.2699153401,
+        "h24": 73378.1644375235
+      },
+      "tx": {
+        "buys_h24": 1110,
+        "sells_h24": 799,
+        "buyers_h24": 369,
+        "sellers_h24": 346
+      }
+    },
+    {
+      "address": "GjTpwasQpHWQGCaCqG5V4WHfUWXxsWLD47giJ5qQVEHR",
+      "name": "OPCAT / WBTC",
+      "symbol": "OPCAT",
+      "price_usd": 0.0015188588516318656,
+      "fdv_usd": 1389851.99572409,
+      "market_cap_usd": 1389851.99572409,
+      "reserve_usd": 56922.5388,
+      "created_at": "2026-12-03T21:46:48Z",
+      "change": {
+        "m5": -0.65,
+        "h1": 2.874,
+        "h6": 2.323,
+        "h24": 29.236
+      },
+      "volume": {
+        "h1": 23164.6047292763,
+        "h6": 154840.946131238,
+        "h24": 564512.919056042
+      },
+      "tx": {
+        "buys_h24": 2526,
+        "sells_h24": 1908,
+        "buyers_h24": 1013,
+        "sellers_h24": 827
+      }
+    },
+    {
+      "address": "9rJezwX6hSnWFgkqtn7sr9nE2ubsz4xEMXnoeFbRrWE9",
+      "name": "CoT / SOL",
+      "symbol": "CoT",
+      "price_usd": 0.0040111349817147585,
+      "fdv_usd": 3979856.31953172,
+      "market_cap_usd": 3995671.29993914,
+      "reserve_usd": 120404.5234,
+      "created_at": "2026-11-20T21:35:05Z",
+      "change": {
+        "m5": 0,
+        "h1": -1.184,
+        "h6": -3.278,
+        "h24": 0.575
+      },
+      "volume": {
+        "h1": 129.3344443413,
+        "h6": 2317.8834811885,
+        "h24": 5569.1064331203
+      },
+      "tx": {
+        "buys_h24": 126,
+        "sells_h24": 45,
+        "buyers_h24": 83,
+        "sellers_h24": 42
+      }
+    },
+    {
+      "address": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+      "name": "AgenC / SOL",
+      "symbol": "AgenC",
+      "price_usd": 0.0011612502351142971,
+      "fdv_usd": 1161128.62954004,
+      "market_cap_usd": 1161128.62954004,
+      "reserve_usd": 126728.7116,
+      "created_at": "2026-05-01T00:05:27Z",
+      "change": {
+        "m5": -0.562,
+        "h1": -2.035,
+        "h6": -5.559,
+        "h24": -14.553
+      },
+      "volume": {
+        "h1": 1821.1511611436,
+        "h6": 20535.6608467293,
+        "h24": 182720.753586305
+      },
+      "tx": {
+        "buys_h24": 2842,
+        "sells_h24": 1073,
+        "buyers_h24": 727,
+        "sellers_h24": 469
+      }
+    },
+    {
+      "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "name": "JOB / SOL",
+      "symbol": "JOB",
+      "price_usd": 0.0028351232487753703,
+      "fdv_usd": 2760692.33904708,
+      "market_cap_usd": 2760732.87187891,
+      "reserve_usd": 188077.1309,
+      "created_at": "2026-10-27T19:13:28Z",
+      "change": {
+        "m5": 0.979,
+        "h1": -0.036,
+        "h6": -6.889,
+        "h24": -15.602
+      },
+      "volume": {
+        "h1": 36345.6362079449,
+        "h6": 179493.96972857,
+        "h24": 776530.539041414
+      },
+      "tx": {
+        "buys_h24": 9024,
+        "sells_h24": 7235,
+        "buyers_h24": 395,
+        "sellers_h24": 381
+      }
+    },
+    {
+      "address": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+      "name": "Pois / SOL",
+      "symbol": "Pois",
+      "price_usd": 0.000962745794752991,
+      "fdv_usd": 961180.039629606,
+      "market_cap_usd": 961180.039777395,
+      "reserve_usd": 90150.7423,
+      "created_at": "2025-09-25T05:26:21Z",
+      "change": {
+        "m5": -0.676,
+        "h1": 9.49,
+        "h6": 3.423,
+        "h24": -22.284
+      },
+      "volume": {
+        "h1": 15752.284889494,
+        "h6": 54874.7947078096,
+        "h24": 415799.946849614
+      },
+      "tx": {
+        "buys_h24": 2606,
+        "sells_h24": 2492,
+        "buyers_h24": 912,
+        "sellers_h24": 1033
+      }
+    },
+    {
+      "address": "ASrKL2w883y9oB4XWvhmFcEnQGXwV5WPjEvRe3D7SVBR",
+      "name": "にくまる / SOL",
+      "symbol": "にくまる",
+      "price_usd": 0.000039865823933989055,
+      "fdv_usd": 38238.0375088115,
+      "market_cap_usd": null,
+      "reserve_usd": 11896.4726,
+      "created_at": "2026-11-19T06:34:17Z",
+      "change": {
+        "m5": 0,
+        "h1": 0,
+        "h6": -2.533,
+        "h24": -34.746
+      },
+      "volume": {
+        "h1": 17.9371241503,
+        "h6": 128.3400561969,
+        "h24": 9370.2972090813
+      },
+      "tx": {
+        "buys_h24": 169,
+        "sells_h24": 113,
+        "buyers_h24": 91,
+        "sellers_h24": 78
+      }
+    },
+    {
+      "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "name": "TRUMP / USDC",
+      "symbol": "TRUMP",
+      "price_usd": 0.7399716523117672,
+      "fdv_usd": 739970679.213577,
+      "market_cap_usd": 232253448.959997,
+      "reserve_usd": 3258172.9739,
+      "created_at": "2025-01-18T06:53:58Z",
+      "change": {
+        "m5": 0.459,
+        "h1": 0.887,
+        "h6": 0.257,
+        "h24": -4.186
+      },
+      "volume": {
+        "h1": 38611.7351100055,
+        "h6": 179888.703074955,
+        "h24": 1021942.72786072
+      },
+      "tx": {
+        "buys_h24": 1697,
+        "sells_h24": 1985,
+        "buyers_h24": 155,
+        "sellers_h24": 230
+      }
+    },
+    {
+      "address": "cb4GFRgEitfu5qtxfRMiqzsaVPwgbD3HEor4cs2jFpn",
+      "name": "QI / SOL",
+      "symbol": "QI",
+      "price_usd": 0.00040431700484624744,
+      "fdv_usd": 385153.290534157,
+      "market_cap_usd": 385153.290536969,
+      "reserve_usd": 68491.873,
+      "created_at": "2026-10-09T04:48:07Z",
+      "change": {
+        "m5": 0.631,
+        "h1": 1.414,
+        "h6": -2.802,
+        "h24": 12.304
+      },
+      "volume": {
+        "h1": 2877.5876358001,
+        "h6": 29636.3026697082,
+        "h24": 108960.806794842
+      },
+      "tx": {
+        "buys_h24": 1080,
+        "sells_h24": 967,
+        "buyers_h24": 430,
+        "sellers_h24": 499
+      }
+    },
+    {
+      "address": "5KgcZKZhJomKQsiDE6F8C7sGHyqyiDHUnjtQxPNTn41V",
+      "name": "DEADFRESH / SOL",
+      "symbol": "DEADFRESH",
+      "price_usd": 0.000024558493950023246,
+      "fdv_usd": 23410.6885002345,
+      "market_cap_usd": null,
+      "reserve_usd": 10186.4798,
+      "created_at": "2026-12-10T01:10:54Z",
+      "change": {
+        "m5": -0.481,
+        "h1": 13.156,
+        "h6": 9.696,
+        "h24": -58.784
+      },
+      "volume": {
+        "h1": 1339.2211969599,
+        "h6": 14283.7074322009,
+        "h24": 413604.924243803
+      },
+      "tx": {
+        "buys_h24": 8448,
+        "sells_h24": 5519,
+        "buyers_h24": 1853,
+        "sellers_h24": 1828
+      }
+    },
+    {
+      "address": "6e7V9eegCHw997T72MxgwwJipZ6GJyZF8NvjkzT1rvpN",
+      "name": "ANSEM / SOL",
+      "symbol": "ANSEM",
+      "price_usd": 0.017546583007435234,
+      "fdv_usd": 17500097.4983749,
+      "market_cap_usd": 17500305.7582999,
+      "reserve_usd": 108906.6372,
+      "created_at": "2026-06-28T06:38:56Z",
+      "change": {
+        "m5": 0.192,
+        "h1": 2.225,
+        "h6": -1.266,
+        "h24": -15.54
+      },
+      "volume": {
+        "h1": 4888.0747958818,
+        "h6": 54544.1719154875,
+        "h24": 159132.084097077
+      },
+      "tx": {
+        "buys_h24": 1652,
+        "sells_h24": 984,
+        "buyers_h24": 527,
+        "sellers_h24": 482
+      }
+    },
+    {
+      "address": "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds",
+      "name": "BITPE / SOL",
+      "symbol": "BITPE",
+      "price_usd": 0.0019848742541538756,
+      "fdv_usd": 1979641.66490232,
+      "market_cap_usd": null,
+      "reserve_usd": 96651.8992,
+      "created_at": "2026-12-10T17:50:14Z",
+      "change": {
+        "m5": -1.588,
+        "h1": -10.457,
+        "h6": 101.171,
+        "h24": 627.265
+      },
+      "volume": {
+        "h1": 97129.0152800939,
+        "h6": 749774.646041013,
+        "h24": 2249536.291818
+      },
+      "tx": {
+        "buys_h24": 110206,
+        "sells_h24": 77097,
+        "buyers_h24": 11079,
+        "sellers_h24": 5588
+      }
+    }
+  ],
+  "new_pools": [
+    {
+      "address": "Hjc4hsKAWuhGj4KU3yAZ3K2kCCqGtiZrb1Gzk6jTmQxb",
+      "name": "RSI / SOL",
+      "symbol": "RSI",
+      "price_usd": 0.000004715453407811998,
+      "fdv_usd": 6763.376957,
+      "market_cap_usd": null,
+      "reserve_usd": 3463.89111960469,
+      "created_at": "2026-12-11T05:04:54Z",
+      "change": {
+        "m5": 32.063,
+        "h1": 32.063,
+        "h6": 32.063,
+        "h24": 32.063
+      },
+      "volume": {
+        "h1": 46.0135155919,
+        "h6": 46.0135155919,
+        "h24": 46.0135155919
+      },
+      "tx": {
+        "buys_h24": 1,
+        "sells_h24": 1,
+        "buyers_h24": 1,
+        "sellers_h24": 1
+      }
+    },
+    {
+      "address": "Dk3V9T7C3kmpVMqAkVdxfpMjx7m73PGGTdZVDQzkfako",
+      "name": "RZLR / SOL",
+      "symbol": "RZLR",
+      "price_usd": 0.000003917991810373687,
+      "fdv_usd": 3255.703554,
+      "market_cap_usd": null,
+      "reserve_usd": 976.674677569143,
+      "created_at": "2026-12-11T05:04:51Z",
+      "change": {
+        "m5": 0,
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "volume": {
+        "h1": 4.9700323615,
+        "h6": 4.9700323615,
+        "h24": 4.9700323615
+      },
+      "tx": {
+        "buys_h24": 1,
+        "sells_h24": 0,
+        "buyers_h24": 1,
+        "sellers_h24": 0
+      }
+    },
+    {
+      "address": "7rdbKhvN3e7NQKuzPWf4GkvyDN6hnXguhJb4jfzHCoqB",
+      "name": "beer / SOL",
+      "symbol": "beer",
+      "price_usd": 0.000001623756375451487,
+      "fdv_usd": 1623.756375,
+      "market_cap_usd": null,
+      "reserve_usd": 1287.80118137057,
+      "created_at": "2026-12-11T05:04:50Z",
+      "change": {
+        "m5": 0,
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "volume": {
+        "h1": 0.5734047647,
+        "h6": 0.5734047647,
+        "h24": 0.5734047647
+      },
+      "tx": {
+        "buys_h24": 1,
+        "sells_h24": 0,
+        "buyers_h24": 1,
+        "sellers_h24": 0
+      }
+    },
+    {
+      "address": "GpnsZaExBgYEJwqJVQsf4V9hFAdaE2HybMqqFnSQ8Pok",
+      "name": "LZY DUR / SOL",
+      "symbol": "LZY DUR",
+      "price_usd": 0.0000018203784595236727,
+      "fdv_usd": 3337.925236,
+      "market_cap_usd": null,
+      "reserve_usd": 1354.26460249047,
+      "created_at": "2026-12-11T05:04:50Z",
+      "change": {
+        "m5": 0,
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "volume": {
+        "h1": 49.0797007152,
+        "h6": 49.0797007152,
+        "h24": 49.0797007152
+      },
+      "tx": {
+        "buys_h24": 1,
+        "sells_h24": 0,
+        "buyers_h24": 1,
+        "sellers_h24": 0
+      }
+    },
+    {
+      "address": "37gp2G1srDRQXXnCzQFBxEtr5xpJ4aBiZhmcLPMNa3Yp",
+      "name": "‮ELKREM / SOL",
+      "symbol": "‮ELKREM",
+      "price_usd": 0.0003231833900212831,
+      "fdv_usd": 316731.8579,
+      "market_cap_usd": null,
+      "reserve_usd": 1179.3483,
+      "created_at": "2026-12-11T05:04:49Z",
+      "change": {
+        "m5": 8.489,
+        "h1": 8.489,
+        "h6": 8.489,
+        "h24": 8.489
+      },
+      "volume": {
+        "h1": 63.0657751292,
+        "h6": 63.0657751292,
+        "h24": 63.0657751292
+      },
+      "tx": {
+        "buys_h24": 5,
+        "sells_h24": 3,
+        "buyers_h24": 2,
+        "sellers_h24": 3
+      }
+    },
+    {
+      "address": "2Tr3ZXG25qR7d9s7DhSiyqbJVoBJT3w3EAS577612LTT",
+      "name": "$HAVOC / SOL",
+      "symbol": "$HAVOC",
+      "price_usd": 0.0000014941599663771262,
+      "fdv_usd": 3257.672072,
+      "market_cap_usd": null,
+      "reserve_usd": 616.551807690362,
+      "created_at": "2026-12-11T05:04:48Z",
+      "change": {
+        "m5": 0,
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "volume": {
+        "h1": 5.6550128958,
+        "h6": 5.6550128958,
+        "h24": 5.6550128958
+      },
+      "tx": {
+        "buys_h24": 1,
+        "sells_h24": 0,
+        "buyers_h24": 1,
+        "sellers_h24": 0
+      }
+    },
+    {
+      "address": "6P8ydBjyR2wqUEUZbAkBbLMVHjapBiA2BTxz1BfPBeZ",
+      "name": "LaMisery / SOL",
+      "symbol": "LaMisery",
+      "price_usd": 4.185013000179831e-7,
+      "fdv_usd": 1885.2030328,
+      "market_cap_usd": null,
+      "reserve_usd": 780.742,
+      "created_at": "2026-12-11T05:04:45Z",
+      "change": {
+        "m5": -42.41,
+        "h1": -42.41,
+        "h6": -42.41,
+        "h24": -42.41
+      },
+      "volume": {
+        "h1": 73.3730659264,
+        "h6": 73.3730659264,
+        "h24": 73.3730659264
+      },
+      "tx": {
+        "buys_h24": 9,
+        "sells_h24": 6,
+        "buyers_h24": 5,
+        "sellers_h24": 1
+      }
+    },
+    {
+      "address": "6nRgTEF926UDFfArL8YeGPAFTQ4xjBjjbMjD1S59MsT9",
+      "name": "RSI / SOL",
+      "symbol": "RSI",
+      "price_usd": 0.0000017923082037041874,
+      "fdv_usd": 2407.29455,
+      "market_cap_usd": null,
+      "reserve_usd": 2020.604,
+      "created_at": "2026-12-11T05:04:44Z",
+      "change": {
+        "m5": -42.376,
+        "h1": -42.376,
+        "h6": -42.376,
+        "h24": -42.376
+      },
+      "volume": {
+        "h1": 1387.753251982,
+        "h6": 1387.753251982,
+        "h24": 1387.753251982
+      },
+      "tx": {
+        "buys_h24": 3,
+        "sells_h24": 13,
+        "buyers_h24": 3,
+        "sellers_h24": 6
+      }
+    },
+    {
+      "address": "CdP9YQdSVbtcZ2y4CUsD8fk74SJiSWSsb3p9QkJVAWiM",
+      "name": "ZCAT / SOL",
+      "symbol": "ZCAT",
+      "price_usd": 0.0000057701766123058125,
+      "fdv_usd": 5677.176671,
+      "market_cap_usd": null,
+      "reserve_usd": 10581.5996,
+      "created_at": "2026-12-11T05:04:43Z",
+      "change": {
+        "m5": 7.208,
+        "h1": 7.208,
+        "h6": 7.208,
+        "h24": 7.208
+      },
+      "volume": {
+        "h1": 351.3934511758,
+        "h6": 351.3934511758,
+        "h24": 351.3934511758
+      },
+      "tx": {
+        "buys_h24": 20,
+        "sells_h24": 1,
+        "buyers_h24": 20,
+        "sellers_h24": 1
+      }
+    },
+    {
+      "address": "SKc4jatag6ig2nKeQKQFjJ2RvSCHzUYHacq7i6s8eRc",
+      "name": "JERBOA / WBTC",
+      "symbol": "JERBOA",
+      "price_usd": 0.000003054156543817544,
+      "fdv_usd": 3054.156544,
+      "market_cap_usd": null,
+      "reserve_usd": 2420.84177022067,
+      "created_at": "2026-12-11T05:04:39Z",
+      "change": {
+        "m5": 0,
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "volume": {
+        "h1": 0.2557274765,
+        "h6": 0.2557274765,
+        "h24": 0.2557274765
+      },
+      "tx": {
+        "buys_h24": 1,
+        "sells_h24": 0,
+        "buyers_h24": 1,
+        "sellers_h24": 0
+      }
+    },
+    {
+      "address": "6h3edWuXhjrkjFerxwNCTt5jexRJy6n1YDBb1UvtRtYd",
+      "name": "RSI / ANT",
+      "symbol": "RSI",
+      "price_usd": 0.0000050160228345345595,
+      "fdv_usd": 6161.486028,
+      "market_cap_usd": null,
+      "reserve_usd": 4300.399,
+      "created_at": "2026-12-11T05:04:38Z",
+      "change": {
+        "m5": 94.939,
+        "h1": 94.939,
+        "h6": 94.939,
+        "h24": 94.939
+      },
+      "volume": {
+        "h1": 3793.5576855581,
+        "h6": 3793.5576855581,
+        "h24": 3793.5576855581
+      },
+      "tx": {
+        "buys_h24": 36,
+        "sells_h24": 22,
+        "buyers_h24": 30,
+        "sellers_h24": 12
+      }
+    },
+    {
+      "address": "3tX7MppNKrPhDeaeQc4c6Pj2D3sx3NdnP9wcoSvfuheg",
+      "name": "BILLY / SOL",
+      "symbol": "BILLY",
+      "price_usd": 0.0000016255354462993162,
+      "fdv_usd": 1644.131821,
+      "market_cap_usd": null,
+      "reserve_usd": 1303.9522,
+      "created_at": "2026-12-11T05:04:36Z",
+      "change": {
+        "m5": -42.652,
+        "h1": -42.652,
+        "h6": -42.652,
+        "h24": -42.652
+      },
+      "volume": {
+        "h1": 746.2833791287,
+        "h6": 746.2833791287,
+        "h24": 746.2833791287
+      },
+      "tx": {
+        "buys_h24": 7,
+        "sells_h24": 8,
+        "buyers_h24": 7,
+        "sellers_h24": 8
+      }
+    },
+    {
+      "address": "4TXG3SYUjR3qKUHFgTJYCgbk1diUqiWVj2uMt8xH4bSC",
+      "name": "vrl / SOL",
+      "symbol": "vrl",
+      "price_usd": 0.0000019096612647294815,
+      "fdv_usd": 8419.018962,
+      "market_cap_usd": null,
+      "reserve_usd": 2069.2843,
+      "created_at": "2026-12-11T05:04:36Z",
+      "change": {
+        "m5": 155.673,
+        "h1": 155.673,
+        "h6": 155.673,
+        "h24": 155.673
+      },
+      "volume": {
+        "h1": 262.9902491848,
+        "h6": 262.9902491848,
+        "h24": 262.9902491848
+      },
+      "tx": {
+        "buys_h24": 16,
+        "sells_h24": 9,
+        "buyers_h24": 8,
+        "sellers_h24": 6
+      }
+    },
+    {
+      "address": "6sMAtw5hefroNQcLUbSP4A9GhmsGmoLA2g94SV78tpnY",
+      "name": "CLAVTOSHI / SOL",
+      "symbol": "CLAVTOSHI",
+      "price_usd": 0.00000665295890235129,
+      "fdv_usd": 6544.560898,
+      "market_cap_usd": null,
+      "reserve_usd": 12322.6839,
+      "created_at": "2026-12-11T05:04:35Z",
+      "change": {
+        "m5": 0.013,
+        "h1": 0.013,
+        "h6": 0.013,
+        "h24": 0.013
+      },
+      "volume": {
+        "h1": 349.1200206906,
+        "h6": 349.1200206906,
+        "h24": 349.1200206906
+      },
+      "tx": {
+        "buys_h24": 11,
+        "sells_h24": 0,
+        "buyers_h24": 11,
+        "sellers_h24": 0
+      }
+    },
+    {
+      "address": "7vbE5T3af1rgppHsqcTDNmsjtcmF8LRHMEEureMfdM9T",
+      "name": "HALH / SOL",
+      "symbol": "HALH",
+      "price_usd": 0.0000012479766200652826,
+      "fdv_usd": 2495.95324,
+      "market_cap_usd": null,
+      "reserve_usd": 1165.5312,
+      "created_at": "2026-12-11T05:04:34Z",
+      "change": {
+        "m5": -23.565,
+        "h1": -23.565,
+        "h6": -23.565,
+        "h24": -23.565
+      },
+      "volume": {
+        "h1": 19.6554382824,
+        "h6": 19.6554382824,
+        "h24": 19.6554382824
+      },
+      "tx": {
+        "buys_h24": 1,
+        "sells_h24": 3,
+        "buyers_h24": 1,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "E2utx7dZs5icSNkoG1UFcDSVtZ3XS9tkoCmBBgKqKuQf",
+      "name": "RZLR / SOL",
+      "symbol": "RZLR",
+      "price_usd": 0.000003071545894970314,
+      "fdv_usd": 6143.09179,
+      "market_cap_usd": null,
+      "reserve_usd": 2427.5237,
+      "created_at": "2026-12-11T05:04:31Z",
+      "change": {
+        "m5": 88.646,
+        "h1": 88.646,
+        "h6": 88.646,
+        "h24": 88.646
+      },
+      "volume": {
+        "h1": 21.9474320593,
+        "h6": 21.9474320593,
+        "h24": 21.9474320593
+      },
+      "tx": {
+        "buys_h24": 6,
+        "sells_h24": 3,
+        "buyers_h24": 3,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "FpiuuUJADSfkWZbgQ5tj63unfrfd3vPisdVovw1JeLo7",
+      "name": "DUVEMAS / SOL",
+      "symbol": "DUVEMAS",
+      "price_usd": 0.0000017423299590324074,
+      "fdv_usd": 1742.329959,
+      "market_cap_usd": null,
+      "reserve_usd": 1379.8672,
+      "created_at": "2026-12-11T05:04:25Z",
+      "change": {
+        "m5": 6.314,
+        "h1": 6.314,
+        "h6": 6.314,
+        "h24": 6.314
+      },
+      "volume": {
+        "h1": 205.7595443,
+        "h6": 205.7595443,
+        "h24": 205.7595443
+      },
+      "tx": {
+        "buys_h24": 4,
+        "sells_h24": 2,
+        "buyers_h24": 4,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "66Z4a7iMKrTj6pfzT4bhWCRAXskG6RfypeMLhH29r3if",
+      "name": "DERP / SOL",
+      "symbol": "DERP",
+      "price_usd": 0.000004715617552482741,
+      "fdv_usd": 4747.151318,
+      "market_cap_usd": null,
+      "reserve_usd": 1638.1723,
+      "created_at": "2026-12-11T05:04:24Z",
+      "change": {
+        "m5": 36.738,
+        "h1": 36.738,
+        "h6": 36.738,
+        "h24": 36.738
+      },
+      "volume": {
+        "h1": 1528.3985663619,
+        "h6": 1528.3985663619,
+        "h24": 1528.3985663619
+      },
+      "tx": {
+        "buys_h24": 17,
+        "sells_h24": 11,
+        "buyers_h24": 6,
+        "sellers_h24": 5
+      }
+    },
+    {
+      "address": "81RNVAhBPFz2efqzvrYpYXsvbGCfRaTzbEnYYMfmPFxT",
+      "name": "RSI / SOL",
+      "symbol": "RSI",
+      "price_usd": 0.000009003253627388068,
+      "fdv_usd": 10306.01209,
+      "market_cap_usd": null,
+      "reserve_usd": 4222.7204,
+      "created_at": "2026-12-11T05:04:23Z",
+      "change": {
+        "m5": 444.519,
+        "h1": 444.519,
+        "h6": 444.519,
+        "h24": 444.519
+      },
+      "volume": {
+        "h1": 9107.641943404,
+        "h6": 9107.641943404,
+        "h24": 9107.641943404
+      },
+      "tx": {
+        "buys_h24": 176,
+        "sells_h24": 84,
+        "buyers_h24": 141,
+        "sellers_h24": 49
+      }
+    },
+    {
+      "address": "Bz1xuPooVBTvTSGWCw5abo3SFbUgU1UDr9fFLb5Zz6PE",
+      "name": "BRAINROT / SOL",
+      "symbol": "BRAINROT",
+      "price_usd": 1.2003861552050687e-7,
+      "fdv_usd": 422.6052196,
+      "market_cap_usd": null,
+      "reserve_usd": 122.9892,
+      "created_at": "2026-12-11T05:04:23Z",
+      "change": {
+        "m5": -87.002,
+        "h1": -87.002,
+        "h6": -87.002,
+        "h24": -87.002
+      },
+      "volume": {
+        "h1": 53.7834414145,
+        "h6": 53.7834414145,
+        "h24": 53.7834414145
+      },
+      "tx": {
+        "buys_h24": 20,
+        "sells_h24": 21,
+        "buyers_h24": 5,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "3tX7MppNKrPhDeaeQc4c6Pj2D3sx3NdnP9wcoSvfuheg",
+      "name": "BILLY / SOL",
+      "symbol": "BILLY",
+      "price_usd": 0.0000016255354462993162,
+      "fdv_usd": 1644.131821,
+      "market_cap_usd": null,
+      "reserve_usd": 1303.4563,
+      "created_at": "2026-12-11T05:04:36Z",
+      "change": {
+        "m5": -22.162,
+        "h1": -22.162,
+        "h6": -22.162,
+        "h24": -22.162
+      },
+      "volume": {
+        "h1": 1270.9770938969,
+        "h6": 1270.9770938969,
+        "h24": 1270.9770938969
+      },
+      "tx": {
+        "buys_h24": 8,
+        "sells_h24": 8,
+        "buyers_h24": 8,
+        "sellers_h24": 8
+      }
+    },
+    {
+      "address": "4TXG3SYUjR3qKUHFgTJYCgbk1diUqiWVj2uMt8xH4bSC",
+      "name": "vrl / SOL",
+      "symbol": "vrl",
+      "price_usd": 8.307312192164707e-7,
+      "fdv_usd": 1439.9778616,
+      "market_cap_usd": null,
+      "reserve_usd": 570.1059,
+      "created_at": "2026-12-11T05:04:36Z",
+      "change": {
+        "m5": -56.27,
+        "h1": -56.27,
+        "h6": -56.27,
+        "h24": -56.27
+      },
+      "volume": {
+        "h1": 451.1157393901,
+        "h6": 451.1157393901,
+        "h24": 451.1157393901
+      },
+      "tx": {
+        "buys_h24": 25,
+        "sells_h24": 19,
+        "buyers_h24": 10,
+        "sellers_h24": 7
+      }
+    },
+    {
+      "address": "6sMAtw5hefroNQcLUbSP4A9GhmsGmoLA2g94SV78tpnY",
+      "name": "CLAVTOSHI / SOL",
+      "symbol": "CLAVTOSHI",
+      "price_usd": 0.00000665295890235129,
+      "fdv_usd": 6652.958902,
+      "market_cap_usd": null,
+      "reserve_usd": 12320.0089,
+      "created_at": "2026-12-11T05:04:35Z",
+      "change": {
+        "m5": 1.669,
+        "h1": 1.669,
+        "h6": 1.669,
+        "h24": 1.669
+      },
+      "volume": {
+        "h1": 501.1023122543,
+        "h6": 501.1023122543,
+        "h24": 501.1023122543
+      },
+      "tx": {
+        "buys_h24": 13,
+        "sells_h24": 1,
+        "buyers_h24": 13,
+        "sellers_h24": 1
+      }
+    },
+    {
+      "address": "7vbE5T3af1rgppHsqcTDNmsjtcmF8LRHMEEureMfdM9T",
+      "name": "HALH / SOL",
+      "symbol": "HALH",
+      "price_usd": 0.0000012479766200652826,
+      "fdv_usd": 2495.95324,
+      "market_cap_usd": null,
+      "reserve_usd": 991.2327,
+      "created_at": "2026-12-11T05:04:34Z",
+      "change": {
+        "m5": -23.565,
+        "h1": -23.565,
+        "h6": -23.565,
+        "h24": -23.565
+      },
+      "volume": {
+        "h1": 23.5154488345,
+        "h6": 23.5154488345,
+        "h24": 23.5154488345
+      },
+      "tx": {
+        "buys_h24": 3,
+        "sells_h24": 4,
+        "buyers_h24": 2,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "E2utx7dZs5icSNkoG1UFcDSVtZ3XS9tkoCmBBgKqKuQf",
+      "name": "RZLR / SOL",
+      "symbol": "RZLR",
+      "price_usd": 0.000003071545894970314,
+      "fdv_usd": 6143.09179,
+      "market_cap_usd": null,
+      "reserve_usd": 2427.5237,
+      "created_at": "2026-12-11T05:04:31Z",
+      "change": {
+        "m5": 88.646,
+        "h1": 88.646,
+        "h6": 88.646,
+        "h24": 88.646
+      },
+      "volume": {
+        "h1": 21.9474320593,
+        "h6": 21.9474320593,
+        "h24": 21.9474320593
+      },
+      "tx": {
+        "buys_h24": 6,
+        "sells_h24": 3,
+        "buyers_h24": 3,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "FpiuuUJADSfkWZbgQ5tj63unfrfd3vPisdVovw1JeLo7",
+      "name": "DUVEMAS / SOL",
+      "symbol": "DUVEMAS",
+      "price_usd": 0.0000017423299590324074,
+      "fdv_usd": 1742.329959,
+      "market_cap_usd": null,
+      "reserve_usd": 1379.8672,
+      "created_at": "2026-12-11T05:04:25Z",
+      "change": {
+        "m5": 6.314,
+        "h1": 6.314,
+        "h6": 6.314,
+        "h24": 6.314
+      },
+      "volume": {
+        "h1": 205.7595443,
+        "h6": 205.7595443,
+        "h24": 205.7595443
+      },
+      "tx": {
+        "buys_h24": 4,
+        "sells_h24": 2,
+        "buyers_h24": 4,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "66Z4a7iMKrTj6pfzT4bhWCRAXskG6RfypeMLhH29r3if",
+      "name": "DERP / SOL",
+      "symbol": "DERP",
+      "price_usd": 0.000004510717895856071,
+      "fdv_usd": 9021.435792,
+      "market_cap_usd": null,
+      "reserve_usd": 3255.7836,
+      "created_at": "2026-12-11T05:04:24Z",
+      "change": {
+        "m5": 159.855,
+        "h1": 159.855,
+        "h6": 159.855,
+        "h24": 159.855
+      },
+      "volume": {
+        "h1": 1912.7584044857,
+        "h6": 1912.7584044857,
+        "h24": 1912.7584044857
+      },
+      "tx": {
+        "buys_h24": 20,
+        "sells_h24": 14,
+        "buyers_h24": 6,
+        "sellers_h24": 6
+      }
+    },
+    {
+      "address": "81RNVAhBPFz2efqzvrYpYXsvbGCfRaTzbEnYYMfmPFxT",
+      "name": "RSI / SOL",
+      "symbol": "RSI",
+      "price_usd": 0.000009195563242054792,
+      "fdv_usd": 9178.003639,
+      "market_cap_usd": null,
+      "reserve_usd": 3975.9622,
+      "created_at": "2026-12-11T05:04:23Z",
+      "change": {
+        "m5": 384.921,
+        "h1": 384.921,
+        "h6": 384.921,
+        "h24": 384.921
+      },
+      "volume": {
+        "h1": 10746.4866542351,
+        "h6": 10746.4866542351,
+        "h24": 10746.4866542351
+      },
+      "tx": {
+        "buys_h24": 213,
+        "sells_h24": 119,
+        "buyers_h24": 167,
+        "sellers_h24": 69
+      }
+    },
+    {
+      "address": "Bz1xuPooVBTvTSGWCw5abo3SFbUgU1UDr9fFLb5Zz6PE",
+      "name": "BRAINROT / SOL",
+      "symbol": "BRAINROT",
+      "price_usd": 1.2003861552050687e-7,
+      "fdv_usd": 240.077231,
+      "market_cap_usd": null,
+      "reserve_usd": 90.2684,
+      "created_at": "2026-12-11T05:04:23Z",
+      "change": {
+        "m5": -92.616,
+        "h1": -92.616,
+        "h6": -92.616,
+        "h24": -92.616
+      },
+      "volume": {
+        "h1": 100.9663703793,
+        "h6": 100.9663703793,
+        "h24": 100.9663703793
+      },
+      "tx": {
+        "buys_h24": 27,
+        "sells_h24": 24,
+        "buyers_h24": 5,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "CV2iNBRBu6tr34qzeYLwRqTVNY2A5LiiLK2Cqy6scCaC",
+      "name": "Minechy / SOL",
+      "symbol": "Minechy",
+      "price_usd": 0.000005342653482280361,
+      "fdv_usd": 5342.620039,
+      "market_cap_usd": null,
+      "reserve_usd": 10108.0764,
+      "created_at": "2026-12-11T05:04:19Z",
+      "change": {
+        "m5": 15.386,
+        "h1": 15.386,
+        "h6": 15.386,
+        "h24": 15.386
+      },
+      "volume": {
+        "h1": 9263.1944216036,
+        "h6": 9263.1944216036,
+        "h24": 9263.1944216036
+      },
+      "tx": {
+        "buys_h24": 188,
+        "sells_h24": 88,
+        "buyers_h24": 185,
+        "sellers_h24": 78
+      }
+    },
+    {
+      "address": "FQQkZjZbuPZVVzthFs4tiy1Vu22V1cchxYZ8VmRyKxiB",
+      "name": "dogbaton / SOL",
+      "symbol": "dogbaton",
+      "price_usd": 7.311532856376539e-8,
+      "fdv_usd": 146.23065712,
+      "market_cap_usd": null,
+      "reserve_usd": 58.4429,
+      "created_at": "2026-12-11T05:04:19Z",
+      "change": {
+        "m5": -95.639,
+        "h1": -95.639,
+        "h6": -95.639,
+        "h24": -95.639
+      },
+      "volume": {
+        "h1": 306.1346112201,
+        "h6": 306.1346112201,
+        "h24": 306.1346112201
+      },
+      "tx": {
+        "buys_h24": 38,
+        "sells_h24": 34,
+        "buyers_h24": 8,
+        "sellers_h24": 7
+      }
+    },
+    {
+      "address": "6f3Lxjnv3UsxuhkgtKCZASoQjETrMzDoxDJWxjNb9QbY",
+      "name": "$S4 / SOL",
+      "symbol": "$S4",
+      "price_usd": 5.447403851217914e-8,
+      "fdv_usd": 108.94807702,
+      "market_cap_usd": null,
+      "reserve_usd": 55.1192,
+      "created_at": "2026-12-11T05:04:18Z",
+      "change": {
+        "m5": -96.654,
+        "h1": -96.654,
+        "h6": -96.654,
+        "h24": -96.654
+      },
+      "volume": {
+        "h1": 301.6730519148,
+        "h6": 301.6730519148,
+        "h24": 301.6730519148
+      },
+      "tx": {
+        "buys_h24": 64,
+        "sells_h24": 56,
+        "buyers_h24": 11,
+        "sellers_h24": 10
+      }
+    },
+    {
+      "address": "JAXrwcFCtpTiM78MeJtAErsZtV9QVo7GCZjCT6FEUtbo",
+      "name": "cupbit / USDC",
+      "symbol": "cupbit",
+      "price_usd": 8.599215312200023e-7,
+      "fdv_usd": 1719.8430624,
+      "market_cap_usd": null,
+      "reserve_usd": 628.5225,
+      "created_at": "2026-12-11T05:04:18Z",
+      "change": {
+        "m5": -78.663,
+        "h1": -78.663,
+        "h6": -78.663,
+        "h24": -78.663
+      },
+      "volume": {
+        "h1": 354.8562694367,
+        "h6": 354.8562694367,
+        "h24": 354.8562694367
+      },
+      "tx": {
+        "buys_h24": 26,
+        "sells_h24": 22,
+        "buyers_h24": 4,
+        "sellers_h24": 3
+      }
+    },
+    {
+      "address": "3Vwv5mS4zJ8Jh2DTe1VaP7fs31F393cMwyswwRektx4K",
+      "name": "7 / ANT",
+      "symbol": "7",
+      "price_usd": 0.000003061216818114607,
+      "fdv_usd": 3061.216818,
+      "market_cap_usd": null,
+      "reserve_usd": 2425.5329,
+      "created_at": "2026-12-11T05:04:16Z",
+      "change": {
+        "m5": -4.659,
+        "h1": -4.659,
+        "h6": -4.659,
+        "h24": -4.659
+      },
+      "volume": {
+        "h1": 510.9002410993,
+        "h6": 510.9002410993,
+        "h24": 510.9002410993
+      },
+      "tx": {
+        "buys_h24": 3,
+        "sells_h24": 4,
+        "buyers_h24": 3,
+        "sellers_h24": 3
+      }
+    },
+    {
+      "address": "Z6ekoDkDuJi1KjAzXiLGZ7uuGGt3TxD8dpoLUbMET98",
+      "name": "memecoins / SOL",
+      "symbol": "memecoins",
+      "price_usd": 0.000020402832314669604,
+      "fdv_usd": 20402.83231,
+      "market_cap_usd": null,
+      "reserve_usd": 9744.0466,
+      "created_at": "2026-12-11T05:04:10Z",
+      "change": {
+        "m5": 16.052,
+        "h1": 16.052,
+        "h6": 16.052,
+        "h24": 16.052
+      },
+      "volume": {
+        "h1": 9385.6153800695,
+        "h6": 9385.6153800695,
+        "h24": 9385.6153800695
+      },
+      "tx": {
+        "buys_h24": 154,
+        "sells_h24": 28,
+        "buyers_h24": 149,
+        "sellers_h24": 23
+      }
+    },
+    {
+      "address": "24FF9sQCsYa7LX3pLYXbKQ3o4zwKagJ7KKSKSyvRxKoe",
+      "name": "bob / SOL",
+      "symbol": "bob",
+      "price_usd": 0.000001623620901278534,
+      "fdv_usd": 1623.620901,
+      "market_cap_usd": null,
+      "reserve_usd": 1287.69373680401,
+      "created_at": "2026-12-11T05:04:08Z",
+      "change": {
+        "m5": 0,
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "volume": {
+        "h1": 0.04907566156,
+        "h6": 0.04907566156,
+        "h24": 0.04907566156
+      },
+      "tx": {
+        "buys_h24": 1,
+        "sells_h24": 0,
+        "buyers_h24": 1,
+        "sellers_h24": 0
+      }
+    },
+    {
+      "address": "5seMpgxAD8sczDpC8bQR5qZAN7pEGCkzxRDYiDghKHr8",
+      "name": "MEMECOINS / SOL",
+      "symbol": "MEMECOINS",
+      "price_usd": 0.000025889899858479227,
+      "fdv_usd": 25826.55206,
+      "market_cap_usd": null,
+      "reserve_usd": 3459.3186,
+      "created_at": "2026-12-11T05:04:02Z",
+      "change": {
+        "m5": 8.762,
+        "h1": 8.762,
+        "h6": 8.762,
+        "h24": 8.762
+      },
+      "volume": {
+        "h1": 351.5225760165,
+        "h6": 351.5225760165,
+        "h24": 351.5225760165
+      },
+      "tx": {
+        "buys_h24": 34,
+        "sells_h24": 45,
+        "buyers_h24": 33,
+        "sellers_h24": 37
+      }
+    },
+    {
+      "address": "C644UCRNYPwjHJWGPsnwD2n9WgjaYNq7GRiGVsXCqBhW",
+      "name": "fg / SOL",
+      "symbol": "fg",
+      "price_usd": 4.999358506097279e-7,
+      "fdv_usd": 999.8717012,
+      "market_cap_usd": null,
+      "reserve_usd": 737.1896,
+      "created_at": "2026-12-11T05:04:01Z",
+      "change": {
+        "m5": -69.38,
+        "h1": -69.38,
+        "h6": -69.38,
+        "h24": -69.38
+      },
+      "volume": {
+        "h1": 24.4855761584,
+        "h6": 24.4855761584,
+        "h24": 24.4855761584
+      },
+      "tx": {
+        "buys_h24": 3,
+        "sells_h24": 5,
+        "buyers_h24": 3,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "9EntaYuuK9B6PqaLceymesU6GfjCj3VfrpNKz5nkCr8a",
+      "name": "fg / SOL",
+      "symbol": "fg",
+      "price_usd": 1.6127116261775806e-7,
+      "fdv_usd": 322.5423252,
+      "market_cap_usd": null,
+      "reserve_usd": 117.6923,
+      "created_at": "2026-12-11T05:04:01Z",
+      "change": {
+        "m5": -90.207,
+        "h1": -90.207,
+        "h6": -90.207,
+        "h24": -90.207
+      },
+      "volume": {
+        "h1": 246.4937890032,
+        "h6": 246.4937890032,
+        "h24": 246.4937890032
+      },
+      "tx": {
+        "buys_h24": 62,
+        "sells_h24": 51,
+        "buyers_h24": 5,
+        "sellers_h24": 4
+      }
+    },
+    {
+      "address": "DAC8nBhGrsuM6GZYWxfW4MNzmzuMy3at9ifSEk38WhvG",
+      "name": "NEURABOOK / SOL",
+      "symbol": "NEURABOOK",
+      "price_usd": 0.000005917757725367814,
+      "fdv_usd": 5917.757725,
+      "market_cap_usd": null,
+      "reserve_usd": 10808.2969,
+      "created_at": "2026-12-11T05:03:59Z",
+      "change": {
+        "m5": 4.324,
+        "h1": 4.324,
+        "h6": 4.324,
+        "h24": 4.324
+      },
+      "volume": {
+        "h1": 726.6014428035,
+        "h6": 726.6014428035,
+        "h24": 726.6014428035
+      },
+      "tx": {
+        "buys_h24": 31,
+        "sells_h24": 12,
+        "buyers_h24": 31,
+        "sellers_h24": 11
+      }
+    },
+    {
+      "address": "8ECEtvJTbyD4hLLaDR3bjcw4VHeAj21jtdHu3h86ZYhu",
+      "name": "SHAQ / SOL",
+      "symbol": "SHAQ",
+      "price_usd": 3.0713255640654717e-8,
+      "fdv_usd": 61.42651128,
+      "market_cap_usd": null,
+      "reserve_usd": 34.0343,
+      "created_at": "2026-12-11T05:03:59Z",
+      "change": {
+        "m5": -98.132,
+        "h1": -98.132,
+        "h6": -98.132,
+        "h24": -98.132
+      },
+      "volume": {
+        "h1": 1394.4975660504,
+        "h6": 1394.4975660504,
+        "h24": 1394.4975660504
+      },
+      "tx": {
+        "buys_h24": 84,
+        "sells_h24": 84,
+        "buyers_h24": 20,
+        "sellers_h24": 16
+      }
+    },
+    {
+      "address": "ChxjUcz65ZGbvDqDpbCPk1xsCkrxfs8pDxE2xM1i5rft",
+      "name": "USRX / SOL",
+      "symbol": "USRX",
+      "price_usd": 0.000002014700907596686,
+      "fdv_usd": 1007.350454,
+      "market_cap_usd": null,
+      "reserve_usd": 1004.088,
+      "created_at": "2026-12-11T05:03:59Z",
+      "change": {
+        "m5": 0.401,
+        "h1": 0.401,
+        "h6": 0.401,
+        "h24": 0.401
+      },
+      "volume": {
+        "h1": 3.4162430256,
+        "h6": 3.4162430256,
+        "h24": 3.4162430256
+      },
+      "tx": {
+        "buys_h24": 3,
+        "sells_h24": 0,
+        "buyers_h24": 2,
+        "sellers_h24": 0
+      }
+    },
+    {
+      "address": "AfMFt2P58vvcz9THEWSwN6py6EKGFoen2uZarcthqVBP",
+      "name": "0018 / SOL",
+      "symbol": "0018",
+      "price_usd": 0.0000017102864965259445,
+      "fdv_usd": 1710.286497,
+      "market_cap_usd": null,
+      "reserve_usd": 1354.4248,
+      "created_at": "2026-12-11T05:03:59Z",
+      "change": {
+        "m5": 2.659,
+        "h1": 2.659,
+        "h6": 2.659,
+        "h24": 2.659
+      },
+      "volume": {
+        "h1": 45.9395735997,
+        "h6": 45.9395735997,
+        "h24": 45.9395735997
+      },
+      "tx": {
+        "buys_h24": 2,
+        "sells_h24": 0,
+        "buyers_h24": 2,
+        "sellers_h24": 0
+      }
+    },
+    {
+      "address": "Ee3erjxP9SfqMsBkmU2wdVe6fBSaw2whvSB6inDtLSfi",
+      "name": "LIANG / SOL",
+      "symbol": "LIANG",
+      "price_usd": 9.325018836869174e-9,
+      "fdv_usd": 9.325018837,
+      "market_cap_usd": null,
+      "reserve_usd": 16.821,
+      "created_at": "2026-12-11T05:03:58Z",
+      "change": {
+        "m5": -92.187,
+        "h1": -92.187,
+        "h6": -92.187,
+        "h24": -92.187
+      },
+      "volume": {
+        "h1": 19.155154939,
+        "h6": 19.155154939,
+        "h24": 19.155154939
+      },
+      "tx": {
+        "buys_h24": 8,
+        "sells_h24": 3,
+        "buyers_h24": 7,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "3sHqzPJsHrzSzxdeMijtEnn6sqJrk5P4uTW3kANQnZTS",
+      "name": "GTA6 Coin / SOL",
+      "symbol": "GTA6 Coin",
+      "price_usd": 0.000002242799691913707,
+      "fdv_usd": 2242.799692,
+      "market_cap_usd": null,
+      "reserve_usd": 1725.0435,
+      "created_at": "2026-12-11T05:03:50Z",
+      "change": {
+        "m5": 19.045,
+        "h1": 19.045,
+        "h6": 19.045,
+        "h24": 19.045
+      },
+      "volume": {
+        "h1": 312.5865441019,
+        "h6": 312.5865441019,
+        "h24": 312.5865441019
+      },
+      "tx": {
+        "buys_h24": 15,
+        "sells_h24": 1,
+        "buyers_h24": 14,
+        "sellers_h24": 1
+      }
+    },
+    {
+      "address": "vjzWagvgYX3PbMGh9DcDqf5jayG8ALhG9GMTbCj8uiY",
+      "name": "RZLR / SOL",
+      "symbol": "RZLR",
+      "price_usd": 2.368117977880646e-8,
+      "fdv_usd": 44.91818142,
+      "market_cap_usd": null,
+      "reserve_usd": 24.3311,
+      "created_at": "2026-12-11T05:03:47Z",
+      "change": {
+        "m5": -98.62,
+        "h1": -98.62,
+        "h6": -98.62,
+        "h24": -98.62
+      },
+      "volume": {
+        "h1": 114.0557177206,
+        "h6": 114.0557177206,
+        "h24": 114.0557177206
+      },
+      "tx": {
+        "buys_h24": 33,
+        "sells_h24": 38,
+        "buyers_h24": 10,
+        "sellers_h24": 8
+      }
+    },
+    {
+      "address": "4yp36j2jHarUeBhe47ytdHJuhjfcauZzkBzVEyGTMaGT",
+      "name": "HALH / SOL",
+      "symbol": "HALH",
+      "price_usd": 0.0000025132698372359223,
+      "fdv_usd": 5026.539674,
+      "market_cap_usd": null,
+      "reserve_usd": 1984.7545,
+      "created_at": "2026-12-11T05:03:46Z",
+      "change": {
+        "m5": 53.932,
+        "h1": 53.932,
+        "h6": 53.932,
+        "h24": 53.932
+      },
+      "volume": {
+        "h1": 69.7224347204,
+        "h6": 69.7224347204,
+        "h24": 69.7224347204
+      },
+      "tx": {
+        "buys_h24": 6,
+        "sells_h24": 4,
+        "buyers_h24": 4,
+        "sellers_h24": 4
+      }
+    },
+    {
+      "address": "FVzmJupLwVdpuNsmQakkgubfsv1JmKrfQ4vyqN1MJuEq",
+      "name": "DERP / SOL",
+      "symbol": "DERP",
+      "price_usd": 1.9589689805160913e-7,
+      "fdv_usd": 391.7937962,
+      "market_cap_usd": null,
+      "reserve_usd": 170.4514,
+      "created_at": "2026-12-11T05:03:45Z",
+      "change": {
+        "m5": -88.42,
+        "h1": -88.42,
+        "h6": -88.42,
+        "h24": -88.42
+      },
+      "volume": {
+        "h1": 366.5278791893,
+        "h6": 366.5278791893,
+        "h24": 366.5278791893
+      },
+      "tx": {
+        "buys_h24": 12,
+        "sells_h24": 16,
+        "buyers_h24": 4,
+        "sellers_h24": 2
+      }
+    },
+    {
+      "address": "7eHE6fr4rAhg4P4aUURgu1u9FcFsEJLV423eguEFfqp4",
+      "name": "Lone / SOL",
+      "symbol": "Lone",
+      "price_usd": 3.6353648882711105e-7,
+      "fdv_usd": 727.0729776,
+      "market_cap_usd": null,
+      "reserve_usd": 391.4758,
+      "created_at": "2026-12-11T05:03:37Z",
+      "change": {
+        "m5": -77.966,
+        "h1": -77.966,
+        "h6": -77.966,
+        "h24": -77.966
+      },
+      "volume": {
+        "h1": 1138.7933332466,
+        "h6": 1138.7933332466,
+        "h24": 1138.7933332466
+      },
+      "tx": {
+        "buys_h24": 30,
+        "sells_h24": 29,
+        "buyers_h24": 5,
+        "sellers_h24": 5
+      }
+    },
+    {
+      "address": "6RdLrJChNE43xpsYvyPQH6p6nw1fxr1YAqjFLBnetuxm",
+      "name": "QBTC / SOL",
+      "symbol": "QBTC",
+      "price_usd": 0.0000066359343035853556,
+      "fdv_usd": 6635.934304,
+      "market_cap_usd": null,
+      "reserve_usd": 11129.3602,
+      "created_at": "2026-12-11T05:03:35Z",
+      "change": {
+        "m5": 15.155,
+        "h1": 15.155,
+        "h6": 15.155,
+        "h24": 15.155
+      },
+      "volume": {
+        "h1": 1337.4204291534,
+        "h6": 1337.4204291534,
+        "h24": 1337.4204291534
+      },
+      "tx": {
+        "buys_h24": 38,
+        "sells_h24": 13,
+        "buyers_h24": 36,
+        "sellers_h24": 11
+      }
+    },
+    {
+      "address": "FMQdtkgGkR2VZAt9Qzj8DndZ7NtExQKvZGWLPUHHozVL",
+      "name": "BRAINROT / SOL",
+      "symbol": "BRAINROT",
+      "price_usd": 2.044736577285873e-7,
+      "fdv_usd": 408.9473154,
+      "market_cap_usd": null,
+      "reserve_usd": 219.875,
+      "created_at": "2026-12-11T05:03:35Z",
+      "change": {
+        "m5": -87.5,
+        "h1": -87.5,
+        "h6": -87.5,
+        "h24": -87.5
+      },
+      "volume": {
+        "h1": 57.2378993903,
+        "h6": 57.2378993903,
+        "h24": 57.2378993903
+      },
+      "tx": {
+        "buys_h24": 17,
+        "sells_h24": 27,
+        "buyers_h24": 5,
+        "sellers_h24": 4
+      }
+    },
+    {
+      "address": "5xL5Y4rkQB8gJ8W3v9cC1G34dNYScHn9hp7HyTt3mp4L",
+      "name": "song / SOL",
+      "symbol": "song",
+      "price_usd": 4.828678880952765e-7,
+      "fdv_usd": 965.7357762,
+      "market_cap_usd": null,
+      "reserve_usd": 271.9957,
+      "created_at": "2026-12-11T05:03:35Z",
+      "change": {
+        "m5": -70.42,
+        "h1": -70.42,
+        "h6": -70.42,
+        "h24": -70.42
+      },
+      "volume": {
+        "h1": 42.9985332183,
+        "h6": 42.9985332183,
+        "h24": 42.9985332183
+      },
+      "tx": {
+        "buys_h24": 14,
+        "sells_h24": 10,
+        "buyers_h24": 2,
+        "sellers_h24": 1
+      }
+    },
+    {
+      "address": "CAS1HjqDAnK3WZ7M2bbraSytEgGZEjPU8HPDDGMeS6z5",
+      "name": "HALH / SOL",
+      "symbol": "HALH",
+      "price_usd": 0.0000031275784728621984,
+      "fdv_usd": 6255.156946,
+      "market_cap_usd": null,
+      "reserve_usd": 2467.6578,
+      "created_at": "2026-12-11T05:03:30Z",
+      "change": {
+        "m5": 91.558,
+        "h1": 91.558,
+        "h6": 91.558,
+        "h24": 91.558
+      },
+      "volume": {
+        "h1": 37.6345285358,
+        "h6": 37.6345285358,
+        "h24": 37.6345285358
+      },
+      "tx": {
+        "buys_h24": 4,
+        "sells_h24": 1,
+        "buyers_h24": 2,
+        "sellers_h24": 1
+      }
+    },
+    {
+      "address": "CVDYenrhK4fomkkS7xx9sqay2UJtMFuRYNokiCrwdqcW",
+      "name": "MOON / SOL",
+      "symbol": "MOON",
+      "price_usd": 1.0335687897000715e-7,
+      "fdv_usd": 206.713758,
+      "market_cap_usd": null,
+      "reserve_usd": 73.0785,
+      "created_at": "2026-12-11T05:03:30Z",
+      "change": {
+        "m5": -93.688,
+        "h1": -93.688,
+        "h6": -93.688,
+        "h24": -93.688
+      },
+      "volume": {
+        "h1": 645.4476023282,
+        "h6": 645.4476023282,
+        "h24": 645.4476023282
+      },
+      "tx": {
+        "buys_h24": 44,
+        "sells_h24": 44,
+        "buyers_h24": 12,
+        "sellers_h24": 10
+      }
+    },
+    {
+      "address": "BhqzrAHgM7fVuyD2a1DkLr7EZwHdJaiW2nAhTw2SMb5W",
+      "name": "7 / ANT",
+      "symbol": "7",
+      "price_usd": 0.0000030612011876190106,
+      "fdv_usd": 3061.201188,
+      "market_cap_usd": null,
+      "reserve_usd": 2429.2325,
+      "created_at": "2026-12-11T05:03:26Z",
+      "change": {
+        "m5": -4.372,
+        "h1": -4.372,
+        "h6": -4.372,
+        "h24": -4.372
+      },
+      "volume": {
+        "h1": 653.0088320259,
+        "h6": 653.0088320259,
+        "h24": 653.0088320259
+      },
+      "tx": {
+        "buys_h24": 9,
+        "sells_h24": 8,
+        "buyers_h24": 6,
+        "sellers_h24": 5
+      }
+    },
+    {
+      "address": "5CyLukdZPBB5WQTTh2oab7baq7U7GdvCwXFgx766cvzN",
+      "name": "song / SOL",
+      "symbol": "song",
+      "price_usd": 0.0000016367258481650728,
+      "fdv_usd": 3273.451696,
+      "market_cap_usd": null,
+      "reserve_usd": 1297.8255,
+      "created_at": "2026-12-11T05:03:25Z",
+      "change": {
+        "m5": 0,
+        "h1": 0,
+        "h6": 0,
+        "h24": 0
+      },
+      "volume": {
+        "h1": 28.2734776047,
+        "h6": 28.2734776047,
+        "h24": 28.2734776047
+      },
+      "tx": {
+        "buys_h24": 1,
+        "sells_h24": 1,
+        "buyers_h24": 1,
+        "sellers_h24": 1
+      }
+    },
+    {
+      "address": "AHh3N2UnbhXanaiBet3xwErboHoi94eyKbGoCjifZhYB",
+      "name": "DERP / SOL",
+      "symbol": "DERP",
+      "price_usd": 3.606802033930679e-7,
+      "fdv_usd": 721.3604068,
+      "market_cap_usd": null,
+      "reserve_usd": 293.9929,
+      "created_at": "2026-12-11T05:03:24Z",
+      "change": {
+        "m5": -78.139,
+        "h1": -78.139,
+        "h6": -78.139,
+        "h24": -78.139
+      },
+      "volume": {
+        "h1": 81.7120085909,
+        "h6": 81.7120085909,
+        "h24": 81.7120085909
+      },
+      "tx": {
+        "buys_h24": 3,
+        "sells_h24": 8,
+        "buyers_h24": 3,
+        "sellers_h24": 3
+      }
+    },
+    {
+      "address": "LXvAfWPBjBENRVnwXiVjEiZnSsZQcpNv5VLiyM9YhiC",
+      "name": "TRUST / SOL",
+      "symbol": "TRUST",
+      "price_usd": 8.294083344179408e-7,
+      "fdv_usd": 1658.8166688,
+      "market_cap_usd": null,
+      "reserve_usd": 474.0933,
+      "created_at": "2026-12-11T05:03:24Z",
+      "change": {
+        "m5": -49.015,
+        "h1": -49.015,
+        "h6": -49.015,
+        "h24": -49.015
+      },
+      "volume": {
+        "h1": 905.9528237284,
+        "h6": 905.9528237284,
+        "h24": 905.9528237284
+      },
+      "tx": {
+        "buys_h24": 89,
+        "sells_h24": 78,
+        "buyers_h24": 12,
+        "sellers_h24": 11
+      }
+    },
+    {
+      "address": "8toqLMV3cAuFXHUVCBDKhoJh4pfqdy6LKcQpAtCeimmX",
+      "name": "STRN / SOL",
+      "symbol": "STRN",
+      "price_usd": 0.00003825649563945516,
+      "fdv_usd": 38468.45544,
+      "market_cap_usd": null,
+      "reserve_usd": 69398.5922,
+      "created_at": "2026-12-11T05:03:22Z",
+      "change": {
+        "m5": 20.012,
+        "h1": 20.012,
+        "h6": 20.012,
+        "h24": 20.012
+      },
+      "volume": {
+        "h1": 93607.0909066427,
+        "h6": 93607.0909066427,
+        "h24": 93607.0909066427
+      },
+      "tx": {
+        "buys_h24": 166,
+        "sells_h24": 106,
+        "buyers_h24": 59,
+        "sellers_h24": 11
+      }
+    },
+    {
+      "address": "Bpo4eqLso6GQ7sYVMz3es6nCebCcN4iwES7kKQsyKzE2",
+      "name": "Comeandsee / SOL",
+      "symbol": "Comeandsee",
+      "price_usd": 2.0657771724394287e-9,
+      "fdv_usd": 4.131554344,
+      "market_cap_usd": null,
+      "reserve_usd": 2.8454,
+      "created_at": "2026-12-11T05:03:21Z",
+      "change": {
+        "m5": -99.873,
+        "h1": -99.873,
+        "h6": -99.873,
+        "h24": -99.873
+      },
+      "volume": {
+        "h1": 1871.4374981042,
+        "h6": 1871.4374981042,
+        "h24": 1871.4374981042
+      },
+      "tx": {
+        "buys_h24": 148,
+        "sells_h24": 147,
+        "buyers_h24": 25,
+        "sellers_h24": 22
+      }
+    }
+  ],
+  "ohlcv": {
+    "2TAgfogn8JRwwTnsGKUa6WUT5Xdv1iMEzfEDMor68X9C": [
+      [
+        1796947200,
+        747.1143494659914,
+        760.7722242149878,
+        736.2380453463593,
+        744.1819435228764,
+        1042546.6931314511
+      ],
+      [
+        1796860800,
+        798.0340667070295,
+        817.1214309675529,
+        740.2159422315559,
+        747.1143494659914,
+        9363810.849673182
+      ],
+      [
+        1796774400,
+        766.9314883146643,
+        799.6960325041201,
+        729.9526553591533,
+        798.0340667070295,
+        8008025.1675692415
+      ],
+      [
+        1796688000,
+        739.2876996695737,
+        779.9916400373218,
+        727.2194103984738,
+        766.9314883146643,
+        8629821.429921083
+      ],
+      [
+        1796601600,
+        818.5996056781511,
+        836.5935326259781,
+        721.5371936721212,
+        739.2876996695737,
+        11321584.834668726
+      ],
+      [
+        1796515200,
+        828.3538112764281,
+        859.6518737995558,
+        788.8744114780112,
+        818.5996056781511,
+        15629443.242225159
+      ],
+      [
+        1796428800,
+        907.889155961486,
+        918.6481013865435,
+        742.2884868417901,
+        828.3538112764281,
+        20785668.544290245
+      ],
+      [
+        1796342400,
+        946.1227766584938,
+        980.444439278272,
+        847.217906034798,
+        907.889155961486,
+        26072653.293989196
+      ],
+      [
+        1796256000,
+        769.073729285757,
+        986.0254633317693,
+        683.7040321577725,
+        946.1227766584938,
+        21940308.915566973
+      ],
+      [
+        1796169600,
+        829.9088397579566,
+        832.2158650792684,
+        765.987305963209,
+        769.073729285757,
+        2221083.2484078547
+      ],
+      [
+        1796083200,
+        846.6825084415182,
+        885.177501346433,
+        820.7860456096179,
+        829.9088397579566,
+        4545192.562651245
+      ],
+      [
+        1795996800,
+        750.6613213235713,
+        847.9543742118789,
+        741.7483792787442,
+        846.6825084415182,
+        4208773.816587634
+      ],
+      [
+        1795910400,
+        720.5701971846993,
+        765.1538808785729,
+        689.7893795985915,
+        750.6613213235713,
+        2243363.4266737537
+      ],
+      [
+        1795824000,
+        733.4917353830718,
+        761.7798462437516,
+        709.824906636475,
+        720.5701971846993,
+        1795142.3640651908
+      ]
+    ],
+    "HktfL7iwGKT5QHjywQkcDnZXScoh811k7akrMZJkCcEF": [
+      [
+        1796947200,
+        1448.7258645138472,
+        1466.302714602484,
+        1437.559570982381,
+        1453.8471364409718,
+        832702.7298503089
+      ],
+      [
+        1796860800,
+        1513.0921195440599,
+        1513.2346042875981,
+        1433.8247589601197,
+        1448.7258645138472,
+        6548709.175063642
+      ],
+      [
+        1796774400,
+        1430.3865586954503,
+        1540.2547019831127,
+        1395.293372502445,
+        1513.0921195440599,
+        13766606.806198657
+      ],
+      [
+        1796688000,
+        1449.3209428310977,
+        1466.5124393715473,
+        1404.1916920932974,
+        1430.3865586954503,
+        10497258.508821858
+      ],
+      [
+        1796601600,
+        1433.4139364249963,
+        1518.1166480378872,
+        1413.7864340004521,
+        1449.3209428310977,
+        15163660.345292706
+      ],
+      [
+        1796515200,
+        1329.2635618671284,
+        1460.8949898329865,
+        1323.8055794845425,
+        1433.4139364249963,
+        22780493.237072535
+      ],
+      [
+        1796428800,
+        1411.6963290586561,
+        1428.3054225782764,
+        1249.1276281276166,
+        1329.2635618671284,
+        32431671.178811982
+      ],
+      [
+        1796342400,
+        1617.52345240335,
+        1626.5572359788846,
+        1314.7686761579403,
+        1411.6963290586561,
+        37417661.72509751
+      ],
+      [
+        1796256000,
+        1643.7761569782633,
+        1671.4087417420346,
+        1477.888621781781,
+        1617.52345240335,
+        27357110.443097398
+      ],
+      [
+        1796169600,
+        1665.4488429521898,
+        1694.5594990315265,
+        1633.2162010286145,
+        1643.7761569782633,
+        5182208.178330323
+      ],
+      [
+        1796083200,
+        1668.1714125593535,
+        1724.150916930248,
+        1650.4242919017681,
+        1665.4488429521898,
+        6192401.637746398
+      ],
+      [
+        1795996800,
+        1656.1501389119378,
+        1691.9682490025582,
+        1614.519836073196,
+        1668.1714125593535,
+        5403690.642549922
+      ],
+      [
+        1795910400,
+        1645.7948601942187,
+        1677.965150189858,
+        1603.600214023502,
+        1656.1501389119378,
+        4732563.605551331
+      ],
+      [
+        1795824000,
+        1658.0643275692034,
+        1676.0084952564919,
+        1633.6608984680754,
+        1645.7948601942187,
+        3527247.591979926
+      ]
+    ],
+    "3wijQvPKm6jHQrAkfPpok5o8WjCWPm1DGG17NmeW8q1w": [
+      [
+        1796947200,
+        1.0008609314766892,
+        1.0065861815939974,
+        0.9906057562722819,
+        1.0013762583388837,
+        601526.3298297607
+      ],
+      [
+        1796860800,
+        1.0025632108917628,
+        1.0110826525632084,
+        0.9898247422427028,
+        1.0008609314766892,
+        4142502.6644044304
+      ],
+      [
+        1796774400,
+        1.0001111153254505,
+        1.0126984132278893,
+        0.9866796508251154,
+        1.0025632108917628,
+        5990798.762095727
+      ],
+      [
+        1796688000,
+        0.9993448071691599,
+        1.0072915214502691,
+        0.9931681712306499,
+        1.0001111153254505,
+        1513262.8005305005
+      ],
+      [
+        1796601600,
+        1.001111360506028,
+        1.006265238364486,
+        0.9920008115712149,
+        0.9993448071691599,
+        458441.69475794915
+      ],
+      [
+        1796515200,
+        0.9981531460196488,
+        1.0068774651038717,
+        0.9920993227145688,
+        1.001111360506028,
+        1323601.3672154807
+      ],
+      [
+        1796428800,
+        0.9990569996826836,
+        1.0067586176725671,
+        0.989646852910761,
+        0.9981531460196488,
+        1161661.5703038857
+      ],
+      [
+        1796342400,
+        1.001243856735487,
+        1.0307170210905465,
+        0.9786469468317613,
+        0.9990569996826836,
+        1238829.441612341
+      ],
+      [
+        1796256000,
+        0.998792918835284,
+        1.0113685560081793,
+        0.9857426458337163,
+        1.001243856735487,
+        2565267.3740638196
+      ],
+      [
+        1796169600,
+        1.0020339835008245,
+        1.0087382263836486,
+        0.9920593211352297,
+        0.998792918835284,
+        654565.9019957865
+      ],
+      [
+        1796083200,
+        1.0013509863910044,
+        1.0116057561289993,
+        0.9478428327266115,
+        1.0020339835008245,
+        7863514.742313637
+      ],
+      [
+        1795996800,
+        0.9988941607254409,
+        1.0084492251496624,
+        0.9908511143868463,
+        1.0013509863910044,
+        2718330.2112686313
+      ],
+      [
+        1795910400,
+        1.0010477340086759,
+        1.0071876861677862,
+        0.9938484434532044,
+        0.9988941607254409,
+        133850.11411007028
+      ],
+      [
+        1795824000,
+        0.9981962469944003,
+        1.0090069563557804,
+        0.9898536241119122,
+        1.0010477340086759,
+        274329.5880578917
+      ]
+    ],
+    "FjuBy7jjf9DXj9d3R7cHpvcnoFW2iQxf7F7P3vqx4Jza": [
+      [
+        1796947200,
+        135.9177841377677,
+        137.4675014998641,
+        134.7984088746944,
+        136.46489029365128,
+        504561.13316208194
+      ],
+      [
+        1796860800,
+        139.39255526085972,
+        143.377444921973,
+        135.50262326061207,
+        135.9177841377677,
+        4063923.264483136
+      ],
+      [
+        1796774400,
+        133.35534679195962,
+        140.295981802764,
+        130.73581537414836,
+        139.39255526085972,
+        3944045.0664152023
+      ],
+      [
+        1796688000,
+        128.16302278438516,
+        136.315855703891,
+        127.31737340123979,
+        133.35534679195962,
+        3895265.500908447
+      ],
+      [
+        1796601600,
+        133.66370014706578,
+        137.4264919263722,
+        126.7650021056458,
+        128.16302278438516,
+        5360493.657939268
+      ],
+      [
+        1796515200,
+        131.52514524061283,
+        136.75261093294364,
+        131.08104372258737,
+        133.66370014706578,
+        1679688.2124775443
+      ],
+      [
+        1796428800,
+        130.39317927263008,
+        134.32823702896656,
+        127.97876576221076,
+        131.52514524061283,
+        3658207.9242345
+      ],
+      [
+        1796342400,
+        138.76160715644266,
+        140.22010722504143,
+        127.57963731842179,
+        130.39317927263008,
+        3860637.697696319
+      ],
+      [
+        1796256000,
+        138.01434502321825,
+        142.47870790631086,
+        136.3950725578755,
+        138.76160715644266,
+        2915752.138453643
+      ],
+      [
+        1796169600,
+        136.217240784487,
+        141.85258127698845,
+        134.07172089850016,
+        138.01434502321825,
+        2695484.042711355
+      ],
+      [
+        1796083200,
+        136.9595790047748,
+        141.18404766112698,
+        134.700848976557,
+        136.217240784487,
+        4651508.845892821
+      ],
+      [
+        1795996800,
+        133.4475587255365,
+        139.2451206618856,
+        129.6477251313544,
+        136.9595790047748,
+        3540957.1589358496
+      ],
+      [
+        1795910400,
+        132.75117896777854,
+        136.30785349247674,
+        131.28857863793505,
+        133.4475587255365,
+        3060206.819998288
+      ],
+      [
+        1795824000,
+        131.64793708977146,
+        136.3830005316014,
+        130.1255272921679,
+        132.75117896777854,
+        4261035.335626129
+      ]
+    ],
+    "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH": [
+      [
+        1796947200,
+        0.000040585869253114636,
+        0.0009629269811797165,
+        0.00004013414013297849,
+        0.0005619423833206428,
+        3821594.3564006495
+      ]
+    ],
+    "HdngvFTYVLFETcmv5ND3G3upH4yNR5r6NLyFUJtYD5mo": [
+      [
+        1796947200,
+        0.0012902953411177715,
+        0.0020108848699915954,
+        0.0012331704730133804,
+        0.0013925561206104059,
+        378260.51989416906
+      ],
+      [
+        1796860800,
+        0.0006487222140665305,
+        0.002921464844302188,
+        0.0005394840963767133,
+        0.0012902953411177715,
+        3342327.838839745
+      ],
+      [
+        1796774400,
+        0.000027574367464451565,
+        0.0009571484240417145,
+        0.000015371392481481765,
+        0.0006487222140665305,
+        2616124.9300684966
+      ]
+    ],
+    "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G": [
+      [
+        1796947200,
+        0.00012753915962295,
+        0.00018137392200849679,
+        0.00008686492578347045,
+        0.00013295189315974497,
+        173503.27776287138
+      ],
+      [
+        1796860800,
+        0.000025394496654001106,
+        0.00040863794302596797,
+        0.000016212444150667508,
+        0.00012753915962295,
+        2202853.197718045
+      ]
+    ],
+    "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG": [
+      [
+        1796947200,
+        0.0003578899159542513,
+        0.00043442734554681407,
+        0.00016025881061221647,
+        0.00017737295656755772,
+        288591.0576792083
+      ],
+      [
+        1796860800,
+        0.00011676233817897516,
+        0.0013773600079001473,
+        0.00007210982178792032,
+        0.0003578899159542513,
+        5900364.604082318
+      ],
+      [
+        1796774400,
+        0.000039324515996443996,
+        0.0001737671771201979,
+        0.00003675765472005168,
+        0.00011676233817897516,
+        523553.7032612999
+      ]
+    ],
+    "BMjsP7h1TerxAipU2sakiEw2T1NnriVhHYfSEK3CZ5Ds": [
+      [
+        1796947200,
+        0.0010304769510364876,
+        0.002392734217734491,
+        0.0008352938799701654,
+        0.0019318980361018858,
+        694209.6579285555
+      ],
+      [
+        1796860800,
+        0.00027313906749629825,
+        0.0017270261794423824,
+        0.00008149446475906708,
+        0.0010304769510364876,
+        1564846.4251640518
+      ]
+    ],
+    "DjZhjWRwEbfqDjCfUAY4Fsiq9Bfu1LfjnoYP6G4vcNkc": [
+      [
+        1796947200,
+        0.00035668332528368,
+        0.00038249789030587555,
+        0.00018163459429899092,
+        0.0002531272111575087,
+        105971.20187201882
+      ],
+      [
+        1796860800,
+        0.000024382867423911228,
+        0.0005721918108128946,
+        0.000020174321969432937,
+        0.00035668332528368,
+        1298554.222508552
+      ]
+    ],
+    "HCtsvU46BnoksJX4Cawz6TfXocomUhEcBmnrxJqjfFoV": [
+      [
+        1796947200,
+        0.00003440695074549192,
+        0.0000993346986456955,
+        0.000026327050748167394,
+        0.00005511600068437056,
+        91366.72006322721
+      ],
+      [
+        1796860800,
+        0.0000240752629007192,
+        0.0002738265505735463,
+        0.000021385626391560596,
+        0.00003440695074549192,
+        1213311.6298306512
+      ]
+    ],
+    "FV7dYygZZS9vKmZxSeCqUrNNkUXBBCurWaQM2rTqgSNc": [
+      [
+        1796947200,
+        0.00004991358131744595,
+        0.0000909389136009798,
+        0.00004936468441136847,
+        0.00007256940691731168,
+        83994.86862553598
+      ],
+      [
+        1796860800,
+        0.0000445014145590694,
+        0.00044720827564718145,
+        0.00002392159391716215,
+        0.00004991358131744595,
+        2265552.0211626096
+      ]
+    ],
+    "AfrddTGYwCVEQB1gxCAhR8i48o6qtxYqksdVkeLudEhg": [
+      [
+        1796947200,
+        0.05901546578162706,
+        0.05970465649392123,
+        0.05513699702035464,
+        0.056536757111631974,
+        152559.32689359845
+      ],
+      [
+        1796860800,
+        0.06919242532350255,
+        0.07013268146095247,
+        0.05765137997715395,
+        0.05901546578162706,
+        1162766.5947734988
+      ],
+      [
+        1796774400,
+        0.05593600072815774,
+        0.07018142696647595,
+        0.053434227270010355,
+        0.06919242532350255,
+        1502606.6642364014
+      ],
+      [
+        1796688000,
+        0.0475358997836181,
+        0.058726305395803084,
+        0.04727939743039876,
+        0.05593600072815774,
+        2120923.9863414504
+      ],
+      [
+        1796601600,
+        0.05096256312668256,
+        0.05166449432110308,
+        0.04465132314461908,
+        0.0475358997836181,
+        725249.0130262836
+      ],
+      [
+        1796515200,
+        0.04597611701171068,
+        0.05511661769063413,
+        0.045876940077944704,
+        0.05096256312668256,
+        918939.5214390665
+      ],
+      [
+        1796428800,
+        0.04235208696745567,
+        0.047600909431746,
+        0.04000725119335111,
+        0.04597611701171068,
+        1260482.9467382748
+      ],
+      [
+        1796342400,
+        0.05795866402957926,
+        0.05817402073248492,
+        0.03509248198255012,
+        0.04235208696745567,
+        2102486.3730573608
+      ],
+      [
+        1796256000,
+        0.05995085866436045,
+        0.07745623150929641,
+        0.050107643839455436,
+        0.05795866402957926,
+        3433780.73887197
+      ],
+      [
+        1796169600,
+        0.03835074833750297,
+        0.06582331893738318,
+        0.03813567011300874,
+        0.05995085866436045,
+        2427964.7147854194
+      ],
+      [
+        1796083200,
+        0.03270025507714216,
+        0.043957057281424815,
+        0.03184876990212522,
+        0.03835074833750297,
+        536774.7306152168
+      ],
+      [
+        1795996800,
+        0.03198752014643633,
+        0.03316701109210394,
+        0.030258575322067778,
+        0.03270025507714216,
+        16431.77039782116
+      ],
+      [
+        1795910400,
+        0.031735637916968054,
+        0.03359410162430969,
+        0.030265000974003045,
+        0.03198752014643633,
+        12716.89697285798
+      ],
+      [
+        1795824000,
+        0.03209117684496907,
+        0.03296346102825531,
+        0.0299411834070102,
+        0.031735637916968054,
+        12045.696248733382
+      ]
+    ],
+    "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9": [
+      [
+        1796947200,
+        0.7438051492228338,
+        0.7482620626138782,
+        0.7238076813869146,
+        0.7399716523117671,
+        150225.6991853956
+      ],
+      [
+        1796860800,
+        0.7700571473844102,
+        0.7835636097020019,
+        0.7319594666999822,
+        0.7438051492228338,
+        1142559.018915164
+      ],
+      [
+        1796774400,
+        0.7413568136543784,
+        0.7778310393941968,
+        0.7171433280331269,
+        0.7700571473844102,
+        1336901.5906358296
+      ],
+      [
+        1796688000,
+        0.750371712452586,
+        0.7837819585445257,
+        0.7362438670934495,
+        0.7413568136543784,
+        1273850.2231369496
+      ],
+      [
+        1796601600,
+        0.7340748088602249,
+        0.778077119923765,
+        0.7203463676281251,
+        0.750371712452586,
+        1637612.2154418537
+      ],
+      [
+        1796515200,
+        0.7506834523800701,
+        0.784449793541723,
+        0.7153398358738451,
+        0.7340748088602249,
+        2089145.7334477315
+      ],
+      [
+        1796428800,
+        0.6915087501207298,
+        0.768077407957727,
+        0.5930497042224298,
+        0.7506834523800701,
+        2800735.730215082
+      ],
+      [
+        1796342400,
+        0.8178448351721115,
+        0.8433332659049662,
+        0.6340968703703428,
+        0.6915087501207298,
+        3501890.2727037766
+      ],
+      [
+        1796256000,
+        0.7773651616364121,
+        0.8767129543573547,
+        0.7385234241031992,
+        0.8178448351721115,
+        5194500.43575319
+      ],
+      [
+        1796169600,
+        0.8246583570329471,
+        0.8479018366072036,
+        0.7715216479706213,
+        0.7773651616364121,
+        2249820.6496179705
+      ],
+      [
+        1796083200,
+        0.7474413611046957,
+        1.1081962740702296,
+        0.7357298356964211,
+        0.8246583570329471,
+        9647202.569185404
+      ],
+      [
+        1795996800,
+        0.7103219590474439,
+        0.7685799086384968,
+        0.6864765864029015,
+        0.7474413611046957,
+        1591664.1030370947
+      ],
+      [
+        1795910400,
+        0.7551728226536687,
+        0.774565148244739,
+        0.6887928219385525,
+        0.7103219590474439,
+        1693345.9412468346
+      ],
+      [
+        1795824000,
+        0.8791438484835068,
+        0.8896330664515556,
+        0.726548562254283,
+        0.7551728226536687,
+        3773055.964262915
+      ]
+    ],
+    "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN": [
+      [
+        1796947200,
+        0.005006245794677656,
+        0.007145932047397329,
+        0.005006245794677656,
+        0.006068524467443661,
+        261065.48219698403
+      ],
+      [
+        1796860800,
+        0.003159109747534406,
+        0.006068530573561214,
+        0.0030233509602387923,
+        0.005006245794677656,
+        871628.2465805535
+      ],
+      [
+        1796774400,
+        0.0035118302332667896,
+        0.004512557900536732,
+        0.002670076322021936,
+        0.003159109747534406,
+        489933.75364402507
+      ],
+      [
+        1796688000,
+        0.001939276048618287,
+        0.005369874984035325,
+        0.0017649417569143564,
+        0.0035118302332667896,
+        627874.5740062048
+      ],
+      [
+        1796601600,
+        0.000953036106569264,
+        0.002627564462164761,
+        0.00002420539049916086,
+        0.001939276048618287,
+        324778.4405001999
+      ],
+      [
+        1796428800,
+        0.0007216711679471311,
+        0.001013066091293042,
+        0.0007216711679471311,
+        0.000953036106569264,
+        613.4367133954433
+      ],
+      [
+        1795132800,
+        0.0007449046357205756,
+        0.0007449046357205756,
+        0.0007216711679471311,
+        0.0007216711679471311,
+        976.4583502224305
+      ]
+    ]
+  },
+  "categories": {
+    "meme": [
+      {
+        "id": "dogecoin",
+        "symbol": "doge",
+        "name": "Dogecoin",
+        "price": 0.04739303,
+        "market_cap": 7446139011,
+        "volume_24h": 387924664,
+        "change_24h": -2.81472
+      },
+      {
+        "id": "shiba-inu",
+        "symbol": "shib",
+        "name": "Shiba Inu",
+        "price": 0.00000324,
+        "market_cap": 1911758485,
+        "volume_24h": 35843676,
+        "change_24h": -2.13217
+      },
+      {
+        "id": "pepe",
+        "symbol": "pepe",
+        "name": "Pepe",
+        "price": 0.00000368,
+        "market_cap": 1549074748,
+        "volume_24h": 227757422,
+        "change_24h": 2.16123
+      },
+      {
+        "id": "memecore",
+        "symbol": "m",
+        "name": "MemeCore",
+        "price": 0.526573,
+        "market_cap": 1215100042,
+        "volume_24h": 1662991,
+        "change_24h": -3.85695
+      },
+      {
+        "id": "bianrensheng",
+        "symbol": "币安人生",
+        "name": "币安人生 (BinanceLife)",
+        "price": 0.502424,
+        "market_cap": 502418254,
+        "volume_24h": 4068629,
+        "change_24h": 2.78226
+      },
+      {
+        "id": "ape-and-pepe",
+        "symbol": "apepe",
+        "name": "Ape and Pepe",
+        "price": 0.00000146,
+        "market_cap": 307574564,
+        "volume_24h": 9583118,
+        "change_24h": -0.8327
+      },
+      {
+        "id": "official-trump",
+        "symbol": "trump",
+        "name": "Official Trump",
+        "price": 0.737562,
+        "market_cap": 231495965,
+        "volume_24h": 57205644,
+        "change_24h": -4.50263
+      },
+      {
+        "id": "spx6900",
+        "symbol": "spx",
+        "name": "SPX6900",
+        "price": 0.244271,
+        "market_cap": 227399740,
+        "volume_24h": 2915553,
+        "change_24h": -4.5814
+      },
+      {
+        "id": "pudgy-penguins",
+        "symbol": "pengu",
+        "name": "Pudgy Penguins",
+        "price": 0.00324296,
+        "market_cap": 203886861,
+        "volume_24h": 40732040,
+        "change_24h": -4.28069
+      },
+      {
+        "id": "bonk",
+        "symbol": "bonk",
+        "name": "Bonk",
+        "price": 0.00000186,
+        "market_cap": 163985825,
+        "volume_24h": 14197295,
+        "change_24h": -2.34831
+      },
+      {
+        "id": "floki",
+        "symbol": "floki",
+        "name": "FLOKI",
+        "price": 0.00001422,
+        "market_cap": 137127325,
+        "volume_24h": 7652835,
+        "change_24h": -1.60829
+      },
+      {
+        "id": "binance-peg-dogecoin",
+        "symbol": "doge",
+        "name": "Binance-Peg Dogecoin",
+        "price": 0.04734731,
+        "market_cap": 121411553,
+        "volume_24h": 405606,
+        "change_24h": -2.66152
+      },
+      {
+        "id": "dogwifcoin",
+        "symbol": "wif",
+        "name": "dogwifhat",
+        "price": 0.116121,
+        "market_cap": 115966330,
+        "volume_24h": 31764087,
+        "change_24h": -1.62255
+      },
+      {
+        "id": "coco-2",
+        "symbol": "coco",
+        "name": "coco",
+        "price": 0.113268,
+        "market_cap": 113266136,
+        "volume_24h": 18393.23,
+        "change_24h": -0.95186
+      },
+      {
+        "id": "yzy",
+        "symbol": "yzy",
+        "name": "YZY",
+        "price": 0.288077,
+        "market_cap": 86124716,
+        "volume_24h": 199035,
+        "change_24h": -0.03889
+      },
+      {
+        "id": "build-on",
+        "symbol": "b",
+        "name": "BUILDon",
+        "price": 0.085743,
+        "market_cap": 85746688,
+        "volume_24h": 3071422,
+        "change_24h": -3.86911
+      },
+      {
+        "id": "useless-3",
+        "symbol": "useless",
+        "name": "Useless Coin",
+        "price": 0.077383,
+        "market_cap": 77385587,
+        "volume_24h": 5700773,
+        "change_24h": -5.80538
+      },
+      {
+        "id": "non-playable-coin",
+        "symbol": "npc",
+        "name": "Non-Playable Coin",
+        "price": 0.00824812,
+        "market_cap": 66392318,
+        "volume_24h": 809822,
+        "change_24h": -1.16157
+      },
+      {
+        "id": "dog-go-to-the-moon-rune",
+        "symbol": "dog",
+        "name": "Dog (Bitcoin)",
+        "price": 0.0005957,
+        "market_cap": 59563292,
+        "volume_24h": 308770,
+        "change_24h": -5.12144
+      },
+      {
+        "id": "cheems-token",
+        "symbol": "cheems",
+        "name": "Cheems Token",
+        "price": 2.83133e-7,
+        "market_cap": 57649283,
+        "volume_24h": 2026456,
+        "change_24h": 8.98239
+      },
+      {
+        "id": "fartcoin",
+        "symbol": "fartcoin",
+        "name": "Fartcoin",
+        "price": 0.056155,
+        "market_cap": 56170385,
+        "volume_24h": 7828831,
+        "change_24h": -4.37731
+      },
+      {
+        "id": "comedian",
+        "symbol": "ban",
+        "name": "Comedian",
+        "price": 0.053874,
+        "market_cap": 53846836,
+        "volume_24h": 2020915,
+        "change_24h": -5.03562
+      },
+      {
+        "id": "banana-for-scale-2",
+        "symbol": "bananas31",
+        "name": "Banana For Scale",
+        "price": 0.00515554,
+        "market_cap": 51555044,
+        "volume_24h": 3305900,
+        "change_24h": 3.36321
+      },
+      {
+        "id": "cash-cat",
+        "symbol": "cashcat",
+        "name": "Cash Cat",
+        "price": 0.051264,
+        "market_cap": 50625566,
+        "volume_24h": 8639651,
+        "change_24h": -3.02421
+      },
+      {
+        "id": "melania-meme",
+        "symbol": "melania",
+        "name": "Melania Meme",
+        "price": 0.0440998,
+        "market_cap": 44117850,
+        "volume_24h": 4240118,
+        "change_24h": -3.35408
+      }
+    ],
+    "ai": [
+      {
+        "id": "near",
+        "symbol": "near",
+        "name": "NEAR Protocol",
+        "price": 2.6,
+        "market_cap": 3422813835,
+        "volume_24h": 386464562,
+        "change_24h": -6.86972
+      },
+      {
+        "id": "bittensor",
+        "symbol": "tao",
+        "name": "Bittensor",
+        "price": 143.67,
+        "market_cap": 1685759633,
+        "volume_24h": 115679891,
+        "change_24h": -5.79115
+      },
+      {
+        "id": "pieverse",
+        "symbol": "pieverse",
+        "name": "Pieverse",
+        "price": 4.48,
+        "market_cap": 1228422936,
+        "volume_24h": 18604512,
+        "change_24h": 6.29858
+      },
+      {
+        "id": "venice-token",
+        "symbol": "vvv",
+        "name": "Venice Token",
+        "price": 22.56,
+        "market_cap": 1115389664,
+        "volume_24h": 47762541,
+        "change_24h": -10.90239
+      },
+      {
+        "id": "staked-tao-root",
+        "symbol": "sn0",
+        "name": "Staked TAO (Root)",
+        "price": 143.94,
+        "market_cap": 992507304,
+        "volume_24h": 11392493,
+        "change_24h": -5.29986
+      },
+      {
+        "id": "internet-computer",
+        "symbol": "icp",
+        "name": "Internet Computer",
+        "price": 1.53,
+        "market_cap": 854301927,
+        "volume_24h": 25291414,
+        "change_24h": -4.61259
+      },
+      {
+        "id": "render-token",
+        "symbol": "render",
+        "name": "Render",
+        "price": 1.072,
+        "market_cap": 596734352,
+        "volume_24h": 25105775,
+        "change_24h": -5.94571
+      },
+      {
+        "id": "pearl-2",
+        "symbol": "pearl",
+        "name": "Pearl",
+        "price": 1.46,
+        "market_cap": 592071528,
+        "volume_24h": 8929053,
+        "change_24h": 1.36645
+      },
+      {
+        "id": "kite-2",
+        "symbol": "kite",
+        "name": "Kite",
+        "price": 0.117501,
+        "market_cap": 280993670,
+        "volume_24h": 19295134,
+        "change_24h": 4.75323
+      },
+      {
+        "id": "grass",
+        "symbol": "grass",
+        "name": "Grass",
+        "price": 0.301861,
+        "market_cap": 221648149,
+        "volume_24h": 20878867,
+        "change_24h": 5.68895
+      },
+      {
+        "id": "unibase",
+        "symbol": "ub",
+        "name": "Unibase",
+        "price": 0.085971,
+        "market_cap": 214944579,
+        "volume_24h": 3343057,
+        "change_24h": 0.0883
+      },
+      {
+        "id": "fetch-ai",
+        "symbol": "fet",
+        "name": "Artificial Superintelligence Alliance",
+        "price": 0.088809,
+        "market_cap": 205192157,
+        "volume_24h": 80799358,
+        "change_24h": 0.4581
+      },
+      {
+        "id": "virtual-protocol",
+        "symbol": "virtual",
+        "name": "Virtuals Protocol",
+        "price": 0.259147,
+        "market_cap": 170609802,
+        "volume_24h": 11031900,
+        "change_24h": -4.68048
+      },
+      {
+        "id": "sentient",
+        "symbol": "sent",
+        "name": "Sentient",
+        "price": 0.02345911,
+        "market_cap": 169788569,
+        "volume_24h": 10795995,
+        "change_24h": -0.64521
+      },
+      {
+        "id": "the-graph",
+        "symbol": "grt",
+        "name": "The Graph",
+        "price": 0.01455355,
+        "market_cap": 159232073,
+        "volume_24h": 4171244,
+        "change_24h": -4.01333
+      },
+      {
+        "id": "arweave",
+        "symbol": "ar",
+        "name": "Arweave",
+        "price": 1.94,
+        "market_cap": 127634151,
+        "volume_24h": 6463518,
+        "change_24h": -3.02599
+      },
+      {
+        "id": "quack-ai",
+        "symbol": "q",
+        "name": "Quack AI",
+        "price": 0.02405146,
+        "market_cap": 123212012,
+        "volume_24h": 2330808,
+        "change_24h": -1.33899
+      },
+      {
+        "id": "theta-token",
+        "symbol": "theta",
+        "name": "Theta Network",
+        "price": 0.119734,
+        "market_cap": 119743726,
+        "volume_24h": 2312361,
+        "change_24h": 0.0592
+      },
+      {
+        "id": "akash-network",
+        "symbol": "akt",
+        "name": "Akash Network",
+        "price": 0.376513,
+        "market_cap": 113229479,
+        "volume_24h": 1366257,
+        "change_24h": -6.51873
+      },
+      {
+        "id": "origintrail",
+        "symbol": "trac",
+        "name": "OriginTrail",
+        "price": 0.199154,
+        "market_cap": 89068730,
+        "volume_24h": 849283,
+        "change_24h": -3.24403
+      },
+      {
+        "id": "tagger",
+        "symbol": "tag",
+        "name": "TAGGER",
+        "price": 0.00074569,
+        "market_cap": 81188738,
+        "volume_24h": 6505508,
+        "change_24h": 23.14918
+      },
+      {
+        "id": "celium",
+        "symbol": "sn51",
+        "name": "lium",
+        "price": 15.26,
+        "market_cap": 79824074,
+        "volume_24h": 400710,
+        "change_24h": -5.12038
+      },
+      {
+        "id": "stp-network",
+        "symbol": "awe",
+        "name": "AWE Network",
+        "price": 0.04066026,
+        "market_cap": 78978660,
+        "volume_24h": 713310,
+        "change_24h": -0.4624
+      },
+      {
+        "id": "golem",
+        "symbol": "glm",
+        "name": "Golem",
+        "price": 0.074979,
+        "market_cap": 74988159,
+        "volume_24h": 1732560,
+        "change_24h": -5.70519
+      },
+      {
+        "id": "aioz-network",
+        "symbol": "aioz",
+        "name": "AIOZ Network",
+        "price": 0.057086,
+        "market_cap": 73982377,
+        "volume_24h": 4520898,
+        "change_24h": -3.56355
+      }
+    ],
+    "defi": [
+      {
+        "id": "hyperliquid",
+        "symbol": "hype",
+        "name": "Hyperliquid",
+        "price": 59.28,
+        "market_cap": 14082435900,
+        "volume_24h": 808571186,
+        "change_24h": -6.20977
+      },
+      {
+        "id": "staked-ether",
+        "symbol": "steth",
+        "name": "Lido Staked Ether",
+        "price": 1451.28,
+        "market_cap": 13993819447,
+        "volume_24h": 16194538,
+        "change_24h": -1.8719
+      },
+      {
+        "id": "wrapped-steth",
+        "symbol": "wsteth",
+        "name": "Wrapped stETH",
+        "price": 1816.58,
+        "market_cap": 6773202719,
+        "volume_24h": 8280464,
+        "change_24h": -1.86493
+      },
+      {
+        "id": "chainlink",
+        "symbol": "link",
+        "name": "Chainlink",
+        "price": 7.11,
+        "market_cap": 5449604223,
+        "volume_24h": 177189604,
+        "change_24h": -4.55608
+      },
+      {
+        "id": "dai",
+        "symbol": "dai",
+        "name": "Dai",
+        "price": 0.999934,
+        "market_cap": 4201687998,
+        "volume_24h": 167936758,
+        "change_24h": -0.00881
+      },
+      {
+        "id": "bitway",
+        "symbol": "btw",
+        "name": "Bitway",
+        "price": 3.56,
+        "market_cap": 2558714727,
+        "volume_24h": 35394059,
+        "change_24h": 56.37999
+      },
+      {
+        "id": "uniswap",
+        "symbol": "uni",
+        "name": "Uniswap",
+        "price": 3.73,
+        "market_cap": 2259692561,
+        "volume_24h": 176076886,
+        "change_24h": -4.64659
+      },
+      {
+        "id": "spiko-amundi-overnight-swap-fund-eur",
+        "symbol": "eursafo",
+        "name": "Spiko Amundi Overnight Swap Fund (EUR)",
+        "price": 1.098,
+        "market_cap": 2219393612,
+        "volume_24h": 0,
+        "change_24h": -0.94811
+      },
+      {
+        "id": "aave",
+        "symbol": "aave",
+        "name": "Aave",
+        "price": 89.2,
+        "market_cap": 1377830331,
+        "volume_24h": 142589096,
+        "change_24h": -3.28412
+      },
+      {
+        "id": "rain",
+        "symbol": "rain",
+        "name": "Rain",
+        "price": 0.00186477,
+        "market_cap": 1333878017,
+        "volume_24h": 11255752,
+        "change_24h": 11.78877
+      },
+      {
+        "id": "ethena",
+        "symbol": "ena",
+        "name": "Ethena",
+        "price": 0.093599,
+        "market_cap": 1271483097,
+        "volume_24h": 196905611,
+        "change_24h": -6.78134
+      },
+      {
+        "id": "just",
+        "symbol": "jst",
+        "name": "JUST",
+        "price": 0.143472,
+        "market_cap": 1150236456,
+        "volume_24h": 19273035,
+        "change_24h": 0.07461
+      },
+      {
+        "id": "ondo-finance",
+        "symbol": "ondo",
+        "name": "Ondo",
+        "price": 0.218988,
+        "market_cap": 1066525989,
+        "volume_24h": 51403595,
+        "change_24h": -5.08682
+      },
+      {
+        "id": "aster-2",
+        "symbol": "aster",
+        "name": "Aster",
+        "price": 0.39345,
+        "market_cap": 995508919,
+        "volume_24h": 45059154,
+        "change_24h": -2.28894
+      },
+      {
+        "id": "sky",
+        "symbol": "sky",
+        "name": "Sky",
+        "price": 0.04012581,
+        "market_cap": 933152420,
+        "volume_24h": 8375491,
+        "change_24h": -7.51813
+      },
+      {
+        "id": "morpho",
+        "symbol": "morpho",
+        "name": "Morpho",
+        "price": 1.27,
+        "market_cap": 899646928,
+        "volume_24h": 13256111,
+        "change_24h": 0.26061
+      },
+      {
+        "id": "pump-fun",
+        "symbol": "pump",
+        "name": "Pump.fun",
+        "price": 0.00237419,
+        "market_cap": 830470150,
+        "volume_24h": 49571275,
+        "change_24h": -4.7023
+      },
+      {
+        "id": "jupiter-exchange-solana",
+        "symbol": "jup",
+        "name": "Jupiter",
+        "price": 0.191891,
+        "market_cap": 637066644,
+        "volume_24h": 36436287,
+        "change_24h": -6.86005
+      },
+      {
+        "id": "syrupusdc",
+        "symbol": "syrupusdc",
+        "name": "syrupUSDC",
+        "price": 1.2,
+        "market_cap": 608069824,
+        "volume_24h": 1680482,
+        "change_24h": 0.0071
+      },
+      {
+        "id": "jupiter-perpetuals-liquidity-provider-token",
+        "symbol": "jlp",
+        "name": "Jupiter Perpetuals Liquidity Provider Token",
+        "price": 3.24,
+        "market_cap": 574711091,
+        "volume_24h": 5546475,
+        "change_24h": -2.79522
+      },
+      {
+        "id": "binance-staked-sol",
+        "symbol": "bnsol",
+        "name": "Binance Staked SOL",
+        "price": 66.29,
+        "market_cap": 518303649,
+        "volume_24h": 1416424,
+        "change_24h": -4.87538
+      },
+      {
+        "id": "injective-protocol",
+        "symbol": "inj",
+        "name": "Injective",
+        "price": 4.94,
+        "market_cap": 494181472,
+        "volume_24h": 56865511,
+        "change_24h": -6.03509
+      },
+      {
+        "id": "lighter",
+        "symbol": "lit",
+        "name": "Lighter",
+        "price": 1.98,
+        "market_cap": 494039911,
+        "volume_24h": 33113242,
+        "change_24h": -0.22442
+      },
+      {
+        "id": "pancakeswap-token",
+        "symbol": "cake",
+        "name": "PancakeSwap",
+        "price": 1.35,
+        "market_cap": 470009220,
+        "volume_24h": 28944882,
+        "change_24h": -0.39133
+      },
+      {
+        "id": "payfi-strategy-token-usdc",
+        "symbol": "pstusdc",
+        "name": "PayFi Strategy Token USDC",
+        "price": 1.15,
+        "market_cap": 415549500,
+        "volume_24h": 49904,
+        "change_24h": -0.00098
+      }
+    ],
+    "gaming": [
+      {
+        "id": "beam-2",
+        "symbol": "beam",
+        "name": "Beam",
+        "price": 0.00350636,
+        "market_cap": 201584228,
+        "volume_24h": 4741184,
+        "change_24h": -0.77344
+      },
+      {
+        "id": "geodnet",
+        "symbol": "geod",
+        "name": "Geodnet",
+        "price": 0.195479,
+        "market_cap": 147362280,
+        "volume_24h": 867132,
+        "change_24h": 7.3013
+      },
+      {
+        "id": "floki",
+        "symbol": "floki",
+        "name": "FLOKI",
+        "price": 0.00001422,
+        "market_cap": 137127325,
+        "volume_24h": 7652835,
+        "change_24h": -1.60829
+      },
+      {
+        "id": "gmt-token",
+        "symbol": "gomining",
+        "name": "GoMining Token",
+        "price": 0.337284,
+        "market_cap": 135659167,
+        "volume_24h": 10481817,
+        "change_24h": -0.11111
+      },
+      {
+        "id": "rollbit-coin",
+        "symbol": "rlb",
+        "name": "Rollbit Coin",
+        "price": 0.068034,
+        "market_cap": 103298239,
+        "volume_24h": 243737,
+        "change_24h": -4.47176
+      },
+      {
+        "id": "decentraland",
+        "symbol": "mana",
+        "name": "Decentraland",
+        "price": 0.050031,
+        "market_cap": 97968338,
+        "volume_24h": 5950193,
+        "change_24h": -1.71062
+      },
+      {
+        "id": "axie-infinity",
+        "symbol": "axs",
+        "name": "Axie Infinity",
+        "price": 0.510566,
+        "market_cap": 89654521,
+        "volume_24h": 16049777,
+        "change_24h": -3.09897
+      },
+      {
+        "id": "the-sandbox",
+        "symbol": "sand",
+        "name": "The Sandbox",
+        "price": 0.02805697,
+        "market_cap": 82418151,
+        "volume_24h": 20159296,
+        "change_24h": -2.62316
+      },
+      {
+        "id": "superfarm",
+        "symbol": "super",
+        "name": "SuperVerse",
+        "price": 0.09676,
+        "market_cap": 63489146,
+        "volume_24h": 2178472,
+        "change_24h": -3.87039
+      },
+      {
+        "id": "immutable-x",
+        "symbol": "imx",
+        "name": "Immutable",
+        "price": 0.069776,
+        "market_cap": 63119223,
+        "volume_24h": 3338040,
+        "change_24h": -3.96768
+      },
+      {
+        "id": "cross-2",
+        "symbol": "one",
+        "name": "ONEchain",
+        "price": 0.104727,
+        "market_cap": 60997625,
+        "volume_24h": 2358003,
+        "change_24h": -3.34066
+      },
+      {
+        "id": "gala",
+        "symbol": "gala",
+        "name": "GALA",
+        "price": 0.00114596,
+        "market_cap": 59576542,
+        "volume_24h": 8319964,
+        "change_24h": -2.27856
+      },
+      {
+        "id": "wemix-token",
+        "symbol": "wemix",
+        "name": "WEMIX",
+        "price": 0.101622,
+        "market_cap": 50960337,
+        "volume_24h": 406866,
+        "change_24h": 0.65958
+      },
+      {
+        "id": "apecoin",
+        "symbol": "ape",
+        "name": "ApeCoin",
+        "price": 0.050282,
+        "market_cap": 50266700,
+        "volume_24h": 54468966,
+        "change_24h": 8.7132
+      },
+      {
+        "id": "four",
+        "symbol": "form",
+        "name": "Four",
+        "price": 0.128171,
+        "market_cap": 48930597,
+        "volume_24h": 2483973,
+        "change_24h": -2.78685
+      },
+      {
+        "id": "capybobo",
+        "symbol": "pybobo",
+        "name": "Capybobo",
+        "price": 0.00032961,
+        "market_cap": 48667813,
+        "volume_24h": 453303,
+        "change_24h": -0.6517
+      },
+      {
+        "id": "ecomi",
+        "symbol": "omi",
+        "name": "ECOMI",
+        "price": 0.00014376,
+        "market_cap": 38952611,
+        "volume_24h": 545415,
+        "change_24h": -2.96836
+      },
+      {
+        "id": "baby-doge-coin",
+        "symbol": "babydoge",
+        "name": "Baby Doge Coin",
+        "price": 2.10415e-10,
+        "market_cap": 38732067,
+        "volume_24h": 1024608,
+        "change_24h": -2.68017
+      },
+      {
+        "id": "pentagon-chain",
+        "symbol": "pc",
+        "name": "Pentagon Chain",
+        "price": 39.02,
+        "market_cap": 38366927,
+        "volume_24h": 35.55,
+        "change_24h": -1.55751
+      },
+      {
+        "id": "aria-ai",
+        "symbol": "aria",
+        "name": "Aria.AI",
+        "price": 0.190817,
+        "market_cap": 34919235,
+        "volume_24h": 5421390,
+        "change_24h": 2.13341
+      },
+      {
+        "id": "enjincoin",
+        "symbol": "enj",
+        "name": "Enjin Coin",
+        "price": 0.01555608,
+        "market_cap": 31487464,
+        "volume_24h": 3538064,
+        "change_24h": -1.10589
+      },
+      {
+        "id": "deapcoin",
+        "symbol": "dep",
+        "name": "DEAPCOIN",
+        "price": 0.00093649,
+        "market_cap": 27956746,
+        "volume_24h": 114035,
+        "change_24h": -0.78245
+      },
+      {
+        "id": "unipoly",
+        "symbol": "unp",
+        "name": "Unipoly",
+        "price": 0.09994,
+        "market_cap": 27905551,
+        "volume_24h": 472127,
+        "change_24h": -0.02234
+      },
+      {
+        "id": "power-protocol",
+        "symbol": "power",
+        "name": "Power Protocol",
+        "price": 0.129026,
+        "market_cap": 27014223,
+        "volume_24h": 45120071,
+        "change_24h": 44.43738
+      },
+      {
+        "id": "notcoin",
+        "symbol": "not",
+        "name": "Notcoin",
+        "price": 0.00023565,
+        "market_cap": 23444650,
+        "volume_24h": 2954576,
+        "change_24h": -1.19628
+      }
+    ],
+    "depin": [
+      {
+        "id": "bittensor",
+        "symbol": "tao",
+        "name": "Bittensor",
+        "price": 143.67,
+        "market_cap": 1685759633,
+        "volume_24h": 115679891,
+        "change_24h": -5.79115
+      },
+      {
+        "id": "render-token",
+        "symbol": "render",
+        "name": "Render",
+        "price": 1.072,
+        "market_cap": 596734352,
+        "volume_24h": 25105775,
+        "change_24h": -5.94571
+      },
+      {
+        "id": "beldex",
+        "symbol": "bdx",
+        "name": "Beldex",
+        "price": 0.068908,
+        "market_cap": 542473530,
+        "volume_24h": 7291847,
+        "change_24h": 0.33089
+      },
+      {
+        "id": "bittorrent",
+        "symbol": "btt",
+        "name": "BitTorrent",
+        "price": 3.45561e-7,
+        "market_cap": 334698118,
+        "volume_24h": 13758499,
+        "change_24h": 0.37229
+      },
+      {
+        "id": "filecoin",
+        "symbol": "fil",
+        "name": "Filecoin",
+        "price": 0.386885,
+        "market_cap": 331182160,
+        "volume_24h": 42111620,
+        "change_24h": -4.39673
+      },
+      {
+        "id": "grass",
+        "symbol": "grass",
+        "name": "Grass",
+        "price": 0.301861,
+        "market_cap": 221648149,
+        "volume_24h": 20878867,
+        "change_24h": 5.68895
+      },
+      {
+        "id": "the-graph",
+        "symbol": "grt",
+        "name": "The Graph",
+        "price": 0.01455355,
+        "market_cap": 159232073,
+        "volume_24h": 4171244,
+        "change_24h": -4.01333
+      },
+      {
+        "id": "geodnet",
+        "symbol": "geod",
+        "name": "Geodnet",
+        "price": 0.195479,
+        "market_cap": 147362280,
+        "volume_24h": 867132,
+        "change_24h": 7.3013
+      },
+      {
+        "id": "jasmycoin",
+        "symbol": "jasmy",
+        "name": "JasmyCoin",
+        "price": 0.00280343,
+        "market_cap": 138601365,
+        "volume_24h": 4388517,
+        "change_24h": -2.69206
+      },
+      {
+        "id": "zebec-network",
+        "symbol": "zbcn",
+        "name": "Zebec Network",
+        "price": 0.00131219,
+        "market_cap": 131184506,
+        "volume_24h": 7163404,
+        "change_24h": -1.45132
+      },
+      {
+        "id": "arweave",
+        "symbol": "ar",
+        "name": "Arweave",
+        "price": 1.94,
+        "market_cap": 127634151,
+        "volume_24h": 6463518,
+        "change_24h": -3.02599
+      },
+      {
+        "id": "iota",
+        "symbol": "iota",
+        "name": "IOTA",
+        "price": 0.02529835,
+        "market_cap": 121083719,
+        "volume_24h": 4975181,
+        "change_24h": -3.10255
+      },
+      {
+        "id": "theta-token",
+        "symbol": "theta",
+        "name": "Theta Network",
+        "price": 0.119734,
+        "market_cap": 119743726,
+        "volume_24h": 2312361,
+        "change_24h": 0.0592
+      },
+      {
+        "id": "akash-network",
+        "symbol": "akt",
+        "name": "Akash Network",
+        "price": 0.376513,
+        "market_cap": 113229479,
+        "volume_24h": 1366257,
+        "change_24h": -6.51873
+      },
+      {
+        "id": "origintrail",
+        "symbol": "trac",
+        "name": "OriginTrail",
+        "price": 0.199154,
+        "market_cap": 89068730,
+        "volume_24h": 849283,
+        "change_24h": -3.24403
+      },
+      {
+        "id": "celium",
+        "symbol": "sn51",
+        "name": "lium",
+        "price": 15.26,
+        "market_cap": 79824074,
+        "volume_24h": 400710,
+        "change_24h": -5.12038
+      },
+      {
+        "id": "golem",
+        "symbol": "glm",
+        "name": "Golem",
+        "price": 0.074979,
+        "market_cap": 74988159,
+        "volume_24h": 1732560,
+        "change_24h": -5.70519
+      },
+      {
+        "id": "aioz-network",
+        "symbol": "aioz",
+        "name": "AIOZ Network",
+        "price": 0.057086,
+        "market_cap": 73982377,
+        "volume_24h": 4520898,
+        "change_24h": -3.56355
+      },
+      {
+        "id": "impossible-cloud-network-token",
+        "symbol": "icnt",
+        "name": "Impossible Cloud Network Token",
+        "price": 0.268979,
+        "market_cap": 68052785,
+        "volume_24h": 6267778,
+        "change_24h": -0.17185
+      },
+      {
+        "id": "aethir",
+        "symbol": "ath",
+        "name": "Aethir",
+        "price": 0.00268844,
+        "market_cap": 54115576,
+        "volume_24h": 4302667,
+        "change_24h": -6.17047
+      },
+      {
+        "id": "livepeer",
+        "symbol": "lpt",
+        "name": "Livepeer",
+        "price": 0.886387,
+        "market_cap": 53105242,
+        "volume_24h": 3573396,
+        "change_24h": -3.76211
+      },
+      {
+        "id": "holotoken",
+        "symbol": "hot",
+        "name": "Holo",
+        "price": 0.00029483,
+        "market_cap": 52359225,
+        "volume_24h": 2550080,
+        "change_24h": -0.37146
+      },
+      {
+        "id": "peaq-2",
+        "symbol": "peaq",
+        "name": "peaq",
+        "price": 0.01899904,
+        "market_cap": 50285358,
+        "volume_24h": 1022837,
+        "change_24h": -7.21865
+      },
+      {
+        "id": "acurast",
+        "symbol": "acu",
+        "name": "Acurast",
+        "price": 0.095949,
+        "market_cap": 45402668,
+        "volume_24h": 1579115,
+        "change_24h": -6.56232
+      },
+      {
+        "id": "theta-fuel",
+        "symbol": "tfuel",
+        "name": "Theta Fuel",
+        "price": 0.00573467,
+        "market_cap": 43347090,
+        "volume_24h": 368135,
+        "change_24h": -1.22926
+      }
+    ]
+  }
+}

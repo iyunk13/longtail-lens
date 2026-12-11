@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LongTail Lens — Solana Long-Tail Survival &amp; Narrative Radar</title>
+<meta name="description" content="Which Solana long-tail tokens survive, which narratives are rotating, and where the risk is — powered by live CoinGecko API and GeckoTerminal data.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <div class="eyebrow">Long Tail Hackathon · Analytics, Data &amp; Media · CoinGecko API × Superteam</div>
+    <h1>LongTail <span class="accent">Lens</span></h1>
+    <p class="tagline">Most crypto lives outside the top 100 by market cap. This radar watches the Solana
+    long tail — which new tokens survive, which narratives are rotating, and where the risk is.</p>
+    <div class="status-row">
+      <span id="data-status"><span class="dot spin"></span> Loading live data…</span>
+      <span id="updated-at" class="sub"></span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="card recap">
+    <h2>Daily Recap</h2>
+    <p id="recap-text">Loading…</p>
+  </section>
+
+  <section class="card">
+    <h2>Survival Leaderboard <span class="sub">— top trending pools, ranked by Survival Score</span></h2>
+    <p class="explain"><strong>Survival Score (0–100) =</strong> pool age (25) + liquidity retention vs FDV (25) +
+    24h volume health (25) + buys-vs-sells balance (25). Pools with under $50 liquidity are capped at 10.
+    Hover the last column for the breakdown. Scores are computed live from the data below — no black box.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr>
+          <th>#</th><th>Token</th><th>Score</th><th>Price</th><th>24h</th><th>FDV</th><th>Vol 24h</th><th>Buys / Sells 24h</th><th>14d</th><th title="Age / Liquidity / Volume / Buyers — each out of 25">Breakdown</th>
+        </tr></thead>
+        <tbody id="leaderboard-body"><tr><td colspan="10" class="empty">Loading…</td></tr></tbody>
+      </table>
+    </div>
+    <p class="src">Source: GeckoTerminal <code>/networks/solana/trending_pools</code> + <code>/pools/{address}/ohlcv/day</code> · Data provided by CoinGecko API / GeckoTerminal</p>
+  </section>
+
+  <section class="card">
+    <h2>Narrative Rotation <span class="sub">— where long-tail volume is flowing</span></h2>
+    <div id="narrative-cards" class="grid"><p class="empty">Loading…</p></div>
+    <p class="explain">Narrative tags on long-tail pools are heuristic keyword signals from token names and symbols —
+    not official CoinGecko categories. The table below uses real CoinGecko categories for established coins.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Established narrative (CoinGecko category)</th><th>Coins</th><th>Volume 24h</th><th>Median 24h</th><th>Top by volume</th></tr></thead>
+        <tbody id="category-body"><tr><td colspan="5" class="empty">Loading…</td></tr></tbody>
+      </table>
+    </div>
+    <p class="src">Source: CoinGecko API <code>/coins/markets?category=…</code> (meme-token, artificial-intelligence, decentralized-finance-defi, gaming, depin) · Data provided by CoinGecko API</p>
+  </section>
+
+  <section class="card">
+    <h2>Launchpad Survival <span class="sub">— what share of new pools is still alive, by age</span></h2>
+    <div id="survival-cards" class="grid"><p class="empty">Loading…</p></div>
+    <p id="survival-note" class="explain"></p>
+    <p class="src">Source: GeckoTerminal <code>/networks/solana/new_pools</code> + <code>/networks/solana/trending_pools</code> · Data provided by CoinGecko API / GeckoTerminal</p>
+  </section>
+
+  <section class="card method">
+    <h2>How it works</h2>
+    <ul>
+      <li><strong>Live first.</strong> The page calls the CoinGecko API and GeckoTerminal directly from your browser. If a call fails (rate limit, offline), that panel falls back to the timestamped snapshot in <code>data/snapshot.json</code> and says so — numbers are never invented.</li>
+      <li><strong>Survival Score</strong> is a transparent 0–100 formula: age, liquidity retention, volume health, buyer balance (25 points each). The breakdown is shown for every token.</li>
+      <li><strong>Narratives</strong> are grouped from live pool data; established-category medians come straight from CoinGecko category markets.</li>
+      <li><strong>Refresh the snapshot:</strong> <code>node scripts/refresh.mjs</code> (optional <code>COINGECKO_API_KEY</code> env var raises CoinGecko limits; keys are never committed — see <code>.env.example</code>).</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <p>LongTail Lens — built for the Long Tail hackathon (CoinGecko API × Superteam), Analytics track.
+  Data provided by <a href="https://www.coingecko.com/en/api">CoinGecko API</a> and
+  <a href="https://www.geckoterminal.com/">GeckoTerminal</a>. Not financial advice.</p>
+  <p id="snapshot-note" class="sub"></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
