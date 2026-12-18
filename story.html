@@ -1,0 +1,41 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>I Built a Radar for Solana's Long Tail — LongTail Lens</title>
+<style>body{font-family:Georgia,serif;max-width:720px;margin:2rem auto;padding:0 1rem;line-height:1.65;color:#1a1a1a}h1{font-size:1.9rem;line-height:1.25}h2{margin-top:2rem}a{color:#0b6e4f}li{margin:.4rem 0}</style>
+</head><body><h1>I Built a Radar for Solana&#x27;s Long Tail — From a Phone, in Rural Indonesia</h1>
+<p><em>LongTail Lens, my entry for the Long Tail: CoinGecko API × Superteam hackathon (Analytics, Data &amp; Media track).</em></p>
+<p><strong>Live demo:</strong> <a href="https://iyunk13.github.io/longtail-lens/">https://iyunk13.github.io/longtail-lens/</a></p>
+<p><strong>Code:</strong> <a href="https://github.com/iyunk13/longtail-lens">https://github.com/iyunk13/longtail-lens</a></p>
+<p><strong>Demo video:</strong> <a href="https://youtu.be/Z00ctS0j2u8">https://youtu.be/Z00ctS0j2u8</a></p>
+<h2>The problem nobody looks at</h2>
+<p>Everyone watches the top 100 tokens. But Solana&#x27;s real action — and real danger — lives in the long tail: thousands of new pools launching every week, most of which die quietly within days. If you trade or research there, the questions that matter are not &quot;what&#x27;s the price?&quot; but:</p>
+<li>Which of these tokens are actually surviving?</li>
+<li>Which narratives are rotating right now?</li>
+<li>How deadly is this launchpad, really?</li>
+<p>No dashboard I found answered those three questions in one place, with the math shown. So I built <strong>LongTail Lens</strong>.</p>
+<h2>What it does</h2>
+<p>LongTail Lens is a live analytics dashboard powered by CoinGecko and GeckoTerminal data, fetched in the browser on every page load.</p>
+<p><strong>Survival Score (0–100).</strong> Every trending Solana pool gets a transparent score: pool age (25) + liquidity/FDV retention (25) + 24h volume health (25) + buys-vs-sells balance (25). Pools under $50 liquidity are capped at 10, because a pool you can&#x27;t exit isn&#x27;t &quot;surviving&quot; no matter what the chart says. The formula and the per-token breakdown are printed right in the UI — no black box, argue with the weights if you like.</p>
+<p><strong>Narrative rotation.</strong> 24h volume share, median price change, and risers/fallers across Meme, AI &amp; Agents, DeFi, Gaming, RWA/Tokenized Stocks, and Infra — cross-checked against CoinGecko&#x27;s official category table, so you can see whether the on-chain flow agrees with the market-cap view.</p>
+<p><strong>Launchpad survival rate.</strong> Pools bucketed by age (0–1d, 1–7d, 7–30d, 30d+), where &quot;surviving&quot; means both 24h volume and liquidity above $100. Sample sizes and definitions are shown next to every number, because a survival rate without an <em>n</em> is marketing, not data.</p>
+<p>Plus a top-15 leaderboard by Survival Score with 14-day OHLCV sparklines, and an auto-generated daily recap written from the live data.</p>
+<h2>How the CoinGecko API is used</h2>
+<p>CoinGecko data is not decoration here — it is the product:</p>
+<li><strong>GeckoTerminal API</strong> (CoinGecko&#x27;s on-chain DEX data): Solana trending and new pools — price, FDV, liquidity, 24h volume, buys/sells, pool age — drive the Survival Score, narrative rotation, survival buckets, and leaderboard. Per-pool OHLCV powers the sparklines.</li>
+<li><strong>CoinGecko API</strong>: category market data for the official category table and narrative cross-check.</li>
+<li>A dependency-free Node refresh script rebuilds a timestamped fallback snapshot and honors an optional `COINGECKO_API_KEY` for higher rate limits. No key is ever committed.</li>
+<p>One design rule I refused to break: <strong>no mock data, ever.</strong> If a panel fails to load, it says &quot;data unavailable&quot; instead of inventing numbers. A timestamped snapshot exists only as a clearly labeled fallback. In a market full of fake dashboards, honesty is a feature.</p>
+<h2>The build story</h2>
+<p>I should be honest about how this got built: I&#x27;m an irrigation field worker in Bagor, Nganjuk, Indonesia. I don&#x27;t own a laptop. LongTail Lens was built with an AI assistant doing the heavy lifting on code, while I directed the product: what questions it must answer, what counts as &quot;surviving,&quot; why the formula has to be visible, and why fake data was unacceptable.</p>
+<p>That division of labor is exactly why the stack is boring on purpose: static HTML, CSS, vanilla JavaScript, inline SVG sparklines, GitHub Pages hosting. No build step, no framework churn, nothing that breaks at 2 a.m. When your whole dev environment is a phone and an AI, simplicity is not a compromise — it&#x27;s the architecture.</p>
+<h2>What I&#x27;d tell the next builder</h2>
+<li><strong>Start from the question, not the data.</strong> &quot;Which tokens survive?&quot; produced a better product than &quot;let me chart everything the API returns.&quot;</li>
+<li><strong>Show your formula.</strong> Users trust a score they can audit and distrust one they can&#x27;t — especially in crypto.</li>
+<li><strong>Define your terms on screen.</strong> &quot;Surviving = volume and liquidity both &gt; $100, n = …&quot; turns an opinion into a measurement.</li>
+<li><strong>Never fake a number.</strong> An honest &quot;data unavailable&quot; costs you nothing; one invented figure costs you every user who notices.</li>
+<li><strong>Boring tech ships.</strong> Static site + live API calls beat a fancy stack you can&#x27;t maintain from a phone.</li>
+<h2>What&#x27;s next</h2>
+<p>If LongTail Lens finds its users, the roadmap is: historical Survival Score tracking (did yesterday&#x27;s high scorers actually survive?), alerts when a watched pool&#x27;s score collapses, and the same lens for other chains GeckoTerminal covers.</p>
+<p>Try it live: <a href="https://iyunk13.github.io/longtail-lens/">https://iyunk13.github.io/longtail-lens/</a></p>
+<p>Code (open source): <a href="https://github.com/iyunk13/longtail-lens">https://github.com/iyunk13/longtail-lens</a></p>
+<p><em>Built for the Long Tail hackathon by Iyunk (Chairul Hidayat) — <a href="https://superteam.fun/earn/t/iyunk.">https://superteam.fun/earn/t/iyunk.</a> Data by CoinGecko and GeckoTerminal.</em></p></body></html>
